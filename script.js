@@ -12,7 +12,7 @@
     const filtered=list.filter(p=>`${p.nombre} ${p.categoria} ${p.descripcion}`.toLowerCase().includes(search));
     host.innerHTML=filtered.length?filtered.map(p=>`
       <article class="product-card">
-        <div class="product-image"><span class="product-tag">${esc(p.etiqueta||p.categoria)}</span><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy"></div>
+        <div class="product-image"><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='images/placeholder.svg'"></div>
         <div class="product-info"><span class="product-category">${esc(p.categoria)}</span><h3>${esc(p.nombre)}</h3>
         <p class="product-description">${esc(p.descripcion||"")}</p>
         <div class="product-price">${money(p.precios?.[currency],currency)} <small>${p.precios?.[currency]==null?"":currency}</small></div>
@@ -58,15 +58,5 @@
   ["#footerWhatsApp","#promoWhatsApp","#menuSupport","#mobileWhatsApp"].forEach(sel=>{const el=$(sel);if(el)el.href=wa(contactMsg);});
   $("#year").textContent=new Date().getFullYear();
 
-  // Carrusel publicitario editable desde products.js. Cambia cada 4,5 segundos.
-  const slides=window.PROMO_SLIDES||[];let slideIndex=0,slideTimer;
-  function showSlide(i){
-    if(!slides.length)return;slideIndex=(i+slides.length)%slides.length;const s=slides[slideIndex];
-    $("#heroKicker").textContent=s.kicker||"SURTIDOGO";$("#heroTitle").innerHTML=s.titulo||"";$("#heroText").textContent=s.texto||"";
-    $("#heroLink").textContent=s.boton||"Ver más";$("#heroLink").href=s.enlace||"#ofertas";$("#heroImage").src=s.imagen||"";$("#heroImage").alt=s.alt||"Promoción SurtidoGo";
-    $("#sliderDots").innerHTML=slides.map((_,n)=>`<button class="${n===slideIndex?"active":""}" data-slide="${n}" aria-label="Mostrar anuncio ${n+1}"></button>`).join("");
-  }
-  $("#sliderDots").addEventListener("click",e=>{const b=e.target.closest("[data-slide]");if(!b)return;showSlide(Number(b.dataset.slide));restartSlider();});
-  function restartSlider(){clearInterval(slideTimer);if(slides.length>1)slideTimer=setInterval(()=>showSlide(slideIndex+1),4500);}
-  showSlide(0);restartSlider();renderAll();renderCart();
+  renderAll();renderCart();
 })();

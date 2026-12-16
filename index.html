@@ -8,7 +8,6 @@
   <meta property="og:title" content="SurtidoGo | Todo lo que buscas">
   <meta property="og:description" content="Explora el catálogo de SurtidoGo y envía tu pedido por WhatsApp.">
   <title>SurtidoGo | Todo lo que buscas</title>
-  <link rel="preconnect" href="https://images.unsplash.com">
   <link rel="stylesheet" href="styles.css">
   <script src="products.js" defer></script>
   <script src="script.js" defer></script>
@@ -39,8 +38,12 @@
         <p id="heroText">Electrodomésticos, combos, aceites para motor y promociones especiales.</p>
         <a class="hero-button" id="heroLink" href="#electrodomesticos">Explorar productos <span>›</span></a>
       </div>
-      <div class="hero-image-wrap"><img id="heroImage" src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=1100&q=85" alt="Producto destacado de SurtidoGo"></div>
-      <div class="slider-dots" id="sliderDots" aria-label="Seleccionar anuncio"></div>
+      <div class="hero-visual" aria-label="Categorías de SurtidoGo">
+        <div class="hero-visual-card hero-visual-card-main"><span class="hero-visual-icon">⌂</span><strong>Todo para tu hogar</strong><small>Productos útiles para el día a día</small></div>
+        <div class="hero-visual-card hero-visual-card-kitchen"><span>♨</span><b>Cocina</b></div>
+        <div class="hero-visual-card hero-visual-card-tools"><span>⚙</span><b>Herramientas</b></div>
+        <div class="hero-visual-card hero-visual-card-water"><span>◉</span><b>Agua y bombas</b></div>
+      </div>
     </section>
 
     <section class="benefits" aria-label="Ventajas">
@@ -68,8 +71,13 @@
     </section>
 
     <section class="promo-section" id="ofertas">
-      <div><span class="eyebrow">MÁS DE SURTIDOGO</span><h2>Ofertas y anuncios especiales</h2><p>Consulta por WhatsApp las ofertas y novedades disponibles.</p></div>
-      <a id="promoWhatsApp" href="#" class="outline-button">Consultar promociones por WhatsApp</a>
+      <div class="promo-copy">
+        <span class="promo-label">ESPACIO PARA PRÓXIMAS CAMPAÑAS</span>
+        <h2>Servicios y promociones especiales</h2>
+        <p>Esta sección se habilitará para anunciar remesas a Cuba, recargas móviles y otras novedades.</p>
+        <div class="promo-topics"><span>Remesas</span><span>Recargas móviles</span><span>Nuevas ofertas</span></div>
+      </div>
+      <div class="promo-mark" aria-hidden="true"><span>SG</span><small>MUY PRONTO</small></div>
     </section>
 
     <section class="how-section" id="como-pedir">
