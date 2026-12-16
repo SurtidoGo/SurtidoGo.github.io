@@ -1,8 +1,35 @@
-window.STORE_CONFIG = {storeName:"SurtidoGo",whatsapp:"5358890666"};
+window.STORE_CONFIG = {
+  "storeName": "SurtidoGo",
+  "whatsapp": "5358890666"
+};
 window.PROMO_SLIDES = [
-  {kicker:"SURTIDOGO",titulo:"Productos para tu hogar.",texto:"Explora nuestro catálogo y consulta disponibilidad por WhatsApp.",boton:"Ver catálogo",enlace:"#catalogo",imagen:"https://www.tunisianet.com.tn/317930-large/poele-electrique-tristar-avec-couvercle-30cm-1500w-noir.jpg",alt:"Imagen referencial de cocina"},
-  {kicker:"COMBOS ESPECIALES",titulo:"Ahorra comprando en conjunto.",texto:"Descubre nuestras combinaciones y consulta las opciones disponibles.",boton:"Ver combos",enlace:"#combos",imagen:"https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",alt:"Imagen referencial de combo"},
-  {kicker:"ATENCIÓN POR WHATSAPP",titulo:"Estamos para ayudarte.",texto:"Consulta detalles, disponibilidad y condiciones de entrega.",boton:"Contactar",enlace:"#aceites",imagen:"https://www.kmscn.com/uploadfile/2024/48443_162702205259618.png",alt:"Imagen referencial de producto"}
+  {
+    "kicker": "SURTIDOGO",
+    "titulo": "Productos para tu hogar.",
+    "texto": "Explora nuestro catálogo y consulta disponibilidad por WhatsApp.",
+    "boton": "Ver catálogo",
+    "enlace": "#catalogo",
+    "imagen": "images/IMG-20261216-WA0067.jpg",
+    "alt": "Imagen referencial de cocina"
+  },
+  {
+    "kicker": "COMBOS ESPECIALES",
+    "titulo": "Ahorra comprando en conjunto.",
+    "texto": "Descubre nuestras combinaciones y consulta las opciones disponibles.",
+    "boton": "Ver combos",
+    "enlace": "#combos",
+    "imagen": "images/IMG-20261216-WA0010.jpg",
+    "alt": "Imagen referencial de combo"
+  },
+  {
+    "kicker": "ATENCIÓN POR WHATSAPP",
+    "titulo": "Estamos para ayudarte.",
+    "texto": "Consulta detalles, disponibilidad y condiciones de entrega.",
+    "boton": "Contactar",
+    "enlace": "#aceites",
+    "imagen": "images/IMG-20261216-WA0057.jpg",
+    "alt": "Imagen referencial de producto"
+  }
 ];
 window.PRODUCTS = [
   {
@@ -10,7 +37,7 @@ window.PRODUCTS = [
     "nombre": "Cocina 2 hornillas RUDENKOV",
     "categoria": "Cocina",
     "descripcion": "Gas de balita · magneto · acero inoxidable",
-    "imagen": "https://www.tunisianet.com.tn/317930-large/poele-electrique-tristar-avec-couvercle-30cm-1500w-noir.jpg",
+    "imagen": "images/IMG-20261216-WA0067.jpg",
     "precios": {
       "USD": 25,
       "EUR": null,
@@ -24,7 +51,7 @@ window.PRODUCTS = [
     "nombre": "Sartén eléctrico MAS",
     "categoria": "Cocina",
     "descripcion": "30 × 30 cm · 110 V · 1350 W",
-    "imagen": "https://www.tunisianet.com.tn/317930-large/poele-electrique-tristar-avec-couvercle-30cm-1500w-noir.jpg",
+    "imagen": "images/IMG-20261216-WA0039.jpg",
     "precios": {
       "USD": 45,
       "EUR": null,
@@ -38,7 +65,7 @@ window.PRODUCTS = [
     "nombre": "Olla multifuncional 3 L",
     "categoria": "Cocina",
     "descripcion": "600 W regulable · 110 V · cazuela para EcoFlow",
-    "imagen": "https://static-data2.manualslib.com/product-images/945/1188497/midea-my-cs-series-electric-pressure-cooker.jpg",
+    "imagen": "images/IMG-20261216-WA0008.jpg",
     "precios": {
       "USD": 45,
       "EUR": null,
@@ -52,7 +79,7 @@ window.PRODUCTS = [
     "nombre": "Freidora de aceite BOSSTECH 10 L",
     "categoria": "Cocina",
     "descripcion": "110 V · 2800 W · temperatura 50–200 °C",
-    "imagen": "https://http2.mlstatic.com/D_NQ_NP_632783-MCO93999088837_102025-O.webp",
+    "imagen": "images/IMG-20261216-WA0038.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -66,7 +93,7 @@ window.PRODUCTS = [
     "nombre": "Producto pendiente de identificar",
     "categoria": "Otros",
     "descripcion": "Nombre y características pendientes de confirmar",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/IMG-20261216-WA0003.jpg",
     "precios": {
       "USD": 60,
       "EUR": null,
@@ -80,7 +107,7 @@ window.PRODUCTS = [
     "nombre": "Filtro de agua 16 L",
     "categoria": "Hogar",
     "descripcion": "Capacidad de 16 litros",
-    "imagen": "https://web-res.midea.com/content/dam/midea-aem/global/official/pcp-water-appliance/cate-navi-icon/instant-heater.jpg/jcr%3Acontent/renditions/instant-heater.webp",
+    "imagen": "images/IMG-20261216-WA0063.jpg",
     "precios": {
       "USD": 38,
       "EUR": null,
@@ -94,7 +121,7 @@ window.PRODUCTS = [
     "nombre": "Breakera de 9 posiciones",
     "categoria": "Electricidad",
     "descripcion": "9 posiciones",
-    "imagen": "https://tvshopbd.com/wp-content/uploads/2020/05/VISION-32quot-Smart-TV-H-02S.jpeg",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 12,
       "EUR": null,
@@ -108,7 +135,7 @@ window.PRODUCTS = [
     "nombre": "Ducha con mezcladora",
     "categoria": "Hogar",
     "descripcion": "Agua fría y caliente · altura 116 cm",
-    "imagen": "https://web-res.midea.com/content/dam/midea-aem/global/official/pcp-water-appliance/cate-navi-icon/instant-heater.jpg/jcr%3Acontent/renditions/instant-heater.webp",
+    "imagen": "images/IMG-20261216-WA0059.jpg",
     "precios": {
       "USD": 68,
       "EUR": null,
@@ -122,7 +149,7 @@ window.PRODUCTS = [
     "nombre": "Batidor de mano",
     "categoria": "Cocina",
     "descripcion": "110 V · 500 W · 2 velocidades · cuchilla de 4 hojas",
-    "imagen": "https://www.dokani.tn/web/image/product.product/7165/image_1920?unique=d9f605c",
+    "imagen": "images/IMG-20261216-WA0065.jpg",
     "precios": {
       "USD": 30,
       "EUR": null,
@@ -136,7 +163,7 @@ window.PRODUCTS = [
     "nombre": "Gato de patín hidráulico 2 toneladas",
     "categoria": "Herramientas",
     "descripcion": "Capacidad de 2 toneladas",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 65,
       "EUR": null,
@@ -150,7 +177,7 @@ window.PRODUCTS = [
     "nombre": "Pulidora FUTURE TECH",
     "categoria": "Herramientas",
     "descripcion": "700 W · 110 V · incluye 5 discos de corte",
-    "imagen": "https://a-static.mlcdn.com.br/%7Bw%7Dx%7Bh%7D/kit-furadeira-impacto-dwd502-e-esmerilhadeira-dwe4020-220v-dewalt/cjau1/266086/a5b9cf06d978e128fce2ebde73643287.jpeg",
+    "imagen": "images/IMG-20261216-WA0053.jpg",
     "precios": {
       "USD": 35,
       "EUR": null,
@@ -164,7 +191,7 @@ window.PRODUCTS = [
     "nombre": "Flotante automático para tanques y cisternas",
     "categoria": "Agua",
     "descripcion": "Cable de 3 metros · 110 V",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 8,
       "EUR": null,
@@ -178,7 +205,7 @@ window.PRODUCTS = [
     "nombre": "Ventilador recargable de escritorio",
     "categoria": "Hogar",
     "descripcion": "6 pulgadas · panel solar · incluye 2 bombillos",
-    "imagen": "https://www.kmscn.com/uploadfile/2024/48443_162702205259618.png",
+    "imagen": "images/IMG-20261216-WA0046.jpg",
     "precios": {
       "USD": 38,
       "EUR": null,
@@ -192,7 +219,7 @@ window.PRODUCTS = [
     "nombre": "Motor COOFIX de ½ HP",
     "categoria": "Agua",
     "descripcion": "Impelente y enrollado de cobre · 110 V",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0057.jpg",
     "precios": {
       "USD": 41,
       "EUR": null,
@@ -206,7 +233,7 @@ window.PRODUCTS = [
     "nombre": "Plancha grill Hamilton Beach",
     "categoria": "Cocina",
     "descripcion": "44 × 18 cm · 110 V",
-    "imagen": "https://www.tunisianet.com.tn/317930-large/poele-electrique-tristar-avec-couvercle-30cm-1500w-noir.jpg",
+    "imagen": "images/IMG-20261216-WA0056.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -220,7 +247,7 @@ window.PRODUCTS = [
     "nombre": "Caja de herramientas mixta",
     "categoria": "Herramientas",
     "descripcion": "Cubos de 4 a 32 mm · llaves de 8 a 22 mm",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/IMG-20261216-WA0023.jpg",
     "precios": {
       "USD": 70,
       "EUR": null,
@@ -234,7 +261,7 @@ window.PRODUCTS = [
     "nombre": "Cafetera eléctrica 6 tazas",
     "categoria": "Cocina",
     "descripcion": "110 V",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 33,
       "EUR": null,
@@ -248,7 +275,7 @@ window.PRODUCTS = [
     "nombre": "Ventilador de escritorio F6",
     "categoria": "Hogar",
     "descripcion": "20 000 mAh · luz LED · duración de 15 a 55 horas",
-    "imagen": "https://www.kmscn.com/uploadfile/2024/48443_162702205259618.png",
+    "imagen": "images/IMG-20261216-WA0046.jpg",
     "precios": {
       "USD": 53,
       "EUR": null,
@@ -262,7 +289,7 @@ window.PRODUCTS = [
     "nombre": "Freidora de aire ESTELECTRIC 5 L",
     "categoria": "Cocina",
     "descripcion": "110 V · 1400 W · color negro",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/IMG-20261216-WA0038.jpg",
     "precios": {
       "USD": 53,
       "EUR": null,
@@ -276,7 +303,7 @@ window.PRODUCTS = [
     "nombre": "Presurizador SACO",
     "categoria": "Agua",
     "descripcion": "35 L/min · 1/6 HP · enrollado de cobre",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0048.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -290,7 +317,7 @@ window.PRODUCTS = [
     "nombre": "Motor SACO de 3 HP",
     "categoria": "Agua",
     "descripcion": "110 V · entrada y salida de 3 pulgadas",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0006.jpg",
     "precios": {
       "USD": 295,
       "EUR": null,
@@ -304,7 +331,7 @@ window.PRODUCTS = [
     "nombre": "Presurizador SPC",
     "categoria": "Agua",
     "descripcion": "110 V · 10 L/min · altura máxima 5 m",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0048.jpg",
     "precios": {
       "USD": 42,
       "EUR": null,
@@ -318,7 +345,7 @@ window.PRODUCTS = [
     "nombre": "Cheque plástico de 1 pulgada",
     "categoria": "Agua",
     "descripcion": "1 pulgada",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 4.5,
       "EUR": null,
@@ -332,7 +359,7 @@ window.PRODUCTS = [
     "nombre": "TV Smart Visión de 32 pulgadas",
     "categoria": "Electrónica",
     "descripcion": "HD · Android · Wi-Fi · HDMI · USB · cajita incluida",
-    "imagen": "https://tvshopbd.com/wp-content/uploads/2020/05/VISION-32quot-Smart-TV-H-02S.jpeg",
+    "imagen": "images/IMG-20261216-WA0037.jpg",
     "precios": {
       "USD": 185,
       "EUR": null,
@@ -346,7 +373,7 @@ window.PRODUCTS = [
     "nombre": "Sandwichera Homestar",
     "categoria": "Cocina",
     "descripcion": "110 V · 750 W",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/IMG-20261216-WA0039.jpg",
     "precios": {
       "USD": 18,
       "EUR": null,
@@ -360,7 +387,7 @@ window.PRODUCTS = [
     "nombre": "Sandwichera Grill Milexus",
     "categoria": "Cocina",
     "descripcion": "110 V · 700 W",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/IMG-20261216-WA0039.jpg",
     "precios": {
       "USD": 25,
       "EUR": null,
@@ -374,7 +401,7 @@ window.PRODUCTS = [
     "nombre": "Lámpara con tubo LED de 40",
     "categoria": "Iluminación",
     "descripcion": "110 V",
-    "imagen": "https://tvshopbd.com/wp-content/uploads/2020/05/VISION-32quot-Smart-TV-H-02S.jpeg",
+    "imagen": "images/IMG-20261216-WA0042.jpg",
     "precios": {
       "USD": 6,
       "EUR": null,
@@ -388,7 +415,7 @@ window.PRODUCTS = [
     "nombre": "Ducha TOYO de 3 temperaturas",
     "categoria": "Hogar",
     "descripcion": "110 V · 4400 W",
-    "imagen": "https://web-res.midea.com/content/dam/midea-aem/global/official/pcp-water-appliance/cate-navi-icon/instant-heater.jpg/jcr%3Acontent/renditions/instant-heater.webp",
+    "imagen": "images/IMG-20261216-WA0040.jpg",
     "precios": {
       "USD": 21,
       "EUR": null,
@@ -402,7 +429,7 @@ window.PRODUCTS = [
     "nombre": "Arrocera INPUD de 1,5 L",
     "categoria": "Cocina",
     "descripcion": "Marca INPUD · garantía de 1 mes",
-    "imagen": "https://www.kalley.com.co/medias/7705946481137-001-1400Wx1400H",
+    "imagen": "images/IMG-20261216-WA0041.jpg",
     "precios": {
       "USD": 30,
       "EUR": null,
@@ -416,7 +443,7 @@ window.PRODUCTS = [
     "nombre": "Lámpara LED de 12 W",
     "categoria": "Iluminación",
     "descripcion": "110 V · 16 × 16 cm · no recargable",
-    "imagen": "https://tvshopbd.com/wp-content/uploads/2020/05/VISION-32quot-Smart-TV-H-02S.jpeg",
+    "imagen": "images/IMG-20261216-WA0043.jpg",
     "precios": {
       "USD": 6,
       "EUR": null,
@@ -430,7 +457,7 @@ window.PRODUCTS = [
     "nombre": "Presostato",
     "categoria": "Agua",
     "descripcion": "110 V · 60 Hz · presión máxima 15 bar · IP65",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0013.jpg",
     "precios": {
       "USD": 33,
       "EUR": null,
@@ -444,7 +471,7 @@ window.PRODUCTS = [
     "nombre": "Mochila para fumigar 20 L",
     "categoria": "Herramientas",
     "descripcion": "Capacidad de 20 litros",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/IMG-20261216-WA0032.jpg",
     "precios": {
       "USD": 40,
       "EUR": null,
@@ -458,7 +485,7 @@ window.PRODUCTS = [
     "nombre": "Nevera EKO de 3,5 pies",
     "categoria": "Refrigeración",
     "descripcion": "110 V · llave · luz interior · color gris",
-    "imagen": "https://diyhardware.ph/cdn/shop/products/HFI0189.jpg?v=1641776787",
+    "imagen": "images/IMG-20261216-WA0034.jpg",
     "precios": {
       "USD": 235,
       "EUR": null,
@@ -472,7 +499,7 @@ window.PRODUCTS = [
     "nombre": "Cajita digital FULL HD",
     "categoria": "Electrónica",
     "descripcion": "Decodificadora FULL HD",
-    "imagen": "https://tvshopbd.com/wp-content/uploads/2020/05/VISION-32quot-Smart-TV-H-02S.jpeg",
+    "imagen": "images/IMG-20261216-WA0035.jpg",
     "precios": {
       "USD": 27,
       "EUR": null,
@@ -486,7 +513,7 @@ window.PRODUCTS = [
     "nombre": "Pistola de agua inalámbrica",
     "categoria": "Herramientas",
     "descripcion": "24–35 BAR · 2 baterías de litio",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0028.jpg",
     "precios": {
       "USD": 40,
       "EUR": null,
@@ -500,7 +527,7 @@ window.PRODUCTS = [
     "nombre": "Pulidora COOFIX",
     "categoria": "Herramientas",
     "descripcion": "750 W · incluye 5 discos, carbones y accesorios",
-    "imagen": "https://a-static.mlcdn.com.br/%7Bw%7Dx%7Bh%7D/kit-furadeira-impacto-dwd502-e-esmerilhadeira-dwe4020-220v-dewalt/cjau1/266086/a5b9cf06d978e128fce2ebde73643287.jpeg",
+    "imagen": "images/IMG-20261216-WA0036.jpg",
     "precios": {
       "USD": 35,
       "EUR": null,
@@ -514,7 +541,7 @@ window.PRODUCTS = [
     "nombre": "Olla a presión de 5 L",
     "categoria": "Cocina",
     "descripcion": "Para gas e infrarrojo",
-    "imagen": "https://static-data2.manualslib.com/product-images/945/1188497/midea-my-cs-series-electric-pressure-cooker.jpg",
+    "imagen": "images/IMG-20261216-WA0009.jpg",
     "precios": {
       "USD": 32,
       "EUR": null,
@@ -528,7 +555,7 @@ window.PRODUCTS = [
     "nombre": "Taladro",
     "categoria": "Herramientas",
     "descripcion": "Taladro eléctrico · detalles de modelo pendientes",
-    "imagen": "https://a-static.mlcdn.com.br/%7Bw%7Dx%7Bh%7D/kit-furadeira-impacto-dwd502-e-esmerilhadeira-dwe4020-220v-dewalt/cjau1/266086/a5b9cf06d978e128fce2ebde73643287.jpeg",
+    "imagen": "images/IMG-20261216-WA0019.jpg",
     "precios": {
       "USD": 33,
       "EUR": null,
@@ -542,7 +569,7 @@ window.PRODUCTS = [
     "nombre": "Maleta de cubos",
     "categoria": "Herramientas",
     "descripcion": "Juego de cubos",
-    "imagen": "https://media.falabella.com/falabellaPE/137917593_01/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+    "imagen": "images/IMG-20261216-WA0023.jpg",
     "precios": {
       "USD": 45,
       "EUR": null,
@@ -556,7 +583,7 @@ window.PRODUCTS = [
     "nombre": "Bomba sumergible de 1 HP",
     "categoria": "Agua",
     "descripcion": "220 V · 15 m de cable · altura máxima 57 m",
-    "imagen": "https://media.adeo.com/mkp/f2a0cc1f9166a138ee82f8dc73215234/media.jpeg?width=640",
+    "imagen": "images/IMG-20261216-WA0014.jpg",
     "precios": {
       "USD": 210,
       "EUR": null,
@@ -570,7 +597,7 @@ window.PRODUCTS = [
     "nombre": "Motor periférico SACO de 1 HP",
     "categoria": "Agua",
     "descripcion": "110 V · enrollado e impelente de cobre",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0016.jpg",
     "precios": {
       "USD": 73,
       "EUR": null,
@@ -584,7 +611,7 @@ window.PRODUCTS = [
     "nombre": "Bomba sumergible SACO de 2 HP",
     "categoria": "Agua",
     "descripcion": "220 V · altura máxima 140 m · incluye botonera",
-    "imagen": "https://media.adeo.com/mkp/f2a0cc1f9166a138ee82f8dc73215234/media.jpeg?width=640",
+    "imagen": "images/IMG-20261216-WA0014.jpg",
     "precios": {
       "USD": 240,
       "EUR": null,
@@ -598,7 +625,7 @@ window.PRODUCTS = [
     "nombre": "Motor periférico SACO de ½ HP",
     "categoria": "Agua",
     "descripcion": "110 V · 42 L/min · enrollado de cobre",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0017.jpg",
     "precios": {
       "USD": 40,
       "EUR": null,
@@ -612,7 +639,7 @@ window.PRODUCTS = [
     "nombre": "Batidora de cristal 1,5 L + molinillo",
     "categoria": "Cocina",
     "descripcion": "Vaso de cristal · colores crema y rojo · 110 V",
-    "imagen": "https://www.dokani.tn/web/image/product.product/7165/image_1920?unique=d9f605c",
+    "imagen": "images/IMG-20261216-WA0062.jpg",
     "precios": {
       "USD": 28,
       "EUR": null,
@@ -626,7 +653,7 @@ window.PRODUCTS = [
     "nombre": "Motor autocebante SACO de ½ HP",
     "categoria": "Agua",
     "descripcion": "Ladrón de agua · 110 V · 40 L/min",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0049.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -640,7 +667,7 @@ window.PRODUCTS = [
     "nombre": "Taladro eléctrico COOFIX con percutor",
     "categoria": "Herramientas",
     "descripcion": "710 W · doble giro · incluye barrena y accesorios",
-    "imagen": "https://a-static.mlcdn.com.br/%7Bw%7Dx%7Bh%7D/kit-furadeira-impacto-dwd502-e-esmerilhadeira-dwe4020-220v-dewalt/cjau1/266086/a5b9cf06d978e128fce2ebde73643287.jpeg",
+    "imagen": "images/IMG-20261216-WA0036.jpg",
     "precios": {
       "USD": 35,
       "EUR": null,
@@ -654,7 +681,7 @@ window.PRODUCTS = [
     "nombre": "Motor autocebante GRIMAX de ½ HP",
     "categoria": "Agua",
     "descripcion": "110 V · 35 L/min · succión máxima 8 m",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0001.jpg",
     "precios": {
       "USD": 52,
       "EUR": null,
@@ -668,7 +695,7 @@ window.PRODUCTS = [
     "nombre": "Microondas EKO de 20 L",
     "categoria": "Cocina",
     "descripcion": "110 V · 700 W · color negro efecto espejo",
-    "imagen": "https://www.kalley.com.co/medias/7705946481137-001-1400Wx1400H",
+    "imagen": "images/IMG-20261216-WA0002.jpg",
     "precios": {
       "USD": 90,
       "EUR": null,
@@ -682,7 +709,7 @@ window.PRODUCTS = [
     "nombre": "Caja fuerte ROYAL de 24 L",
     "categoria": "Hogar",
     "descripcion": "43 × 20 × 35 cm",
-    "imagen": "https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 80,
       "EUR": null,
@@ -696,7 +723,7 @@ window.PRODUCTS = [
     "nombre": "Motor periférico COOFIX de 1 HP",
     "categoria": "Agua",
     "descripcion": "750 W · 110 V · enrollado de cobre",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0057.jpg",
     "precios": {
       "USD": 63,
       "EUR": null,
@@ -710,7 +737,7 @@ window.PRODUCTS = [
     "nombre": "Base giratoria para TV",
     "categoria": "Electrónica",
     "descripcion": "Compatible con televisores de 14 a 55 pulgadas",
-    "imagen": "https://tvshopbd.com/wp-content/uploads/2020/05/VISION-32quot-Smart-TV-H-02S.jpeg",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 11,
       "EUR": null,
@@ -724,7 +751,7 @@ window.PRODUCTS = [
     "nombre": "Motor SACO centrífugo de 2 HP",
     "categoria": "Agua",
     "descripcion": "220 V · 600 L/min · para piscina y riego",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0044.jpg",
     "precios": {
       "USD": 245,
       "EUR": null,
@@ -738,7 +765,7 @@ window.PRODUCTS = [
     "nombre": "Arrocera ESTELECTRIC de 1,5 L",
     "categoria": "Cocina",
     "descripcion": "500 W · incluye vaporera · color negro",
-    "imagen": "https://www.kalley.com.co/medias/7705946481137-001-1400Wx1400H",
+    "imagen": "images/IMG-20261216-WA0041.jpg",
     "precios": {
       "USD": 30,
       "EUR": null,
@@ -752,7 +779,7 @@ window.PRODUCTS = [
     "nombre": "Compresor portátil",
     "categoria": "Herramientas",
     "descripcion": "150 PSI",
-    "imagen": "https://www.pedrollousa.com/hubfs/47207376/PEDROLLO/WEBSITE/IMAGES/PK.webp",
+    "imagen": "images/IMG-20261216-WA0025.jpg",
     "precios": {
       "USD": 40,
       "EUR": null,
@@ -766,7 +793,7 @@ window.PRODUCTS = [
     "nombre": "Olla Reina ESTELECTRIC de 7 L",
     "categoria": "Cocina",
     "descripcion": "1000 W · 110 V · 120 min",
-    "imagen": "https://www.kalley.com.co/medias/7705946481137-001-1400Wx1400H",
+    "imagen": "images/IMG-20261216-WA0009.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -780,7 +807,7 @@ window.PRODUCTS = [
     "nombre": "Batidor de mano con tazón",
     "categoria": "Cocina",
     "descripcion": "5 velocidades · tazón de acero inoxidable · 110 V",
-    "imagen": "https://www.dokani.tn/web/image/product.product/7165/image_1920?unique=d9f605c",
+    "imagen": "images/IMG-20261216-WA0060.jpg",
     "precios": {
       "USD": 45,
       "EUR": null,
@@ -796,7 +823,7 @@ window.COMBOS = [
     "nombre": "Combo plancha grill + freidora de aire",
     "categoria": "Combo",
     "descripcion": "Plancha grill + freidora de aire",
-    "imagen": "images/combo-001.svg",
+    "imagen": "images/IMG-20261216-WA0038.jpg",
     "precios": {
       "USD": 105,
       "EUR": null,
@@ -810,7 +837,7 @@ window.COMBOS = [
     "nombre": "Combo sandwichera + batidora de cristal + molinillo",
     "categoria": "Combo",
     "descripcion": "Sandwichera + batidora de cristal + molinillo",
-    "imagen": "images/combo-002.svg",
+    "imagen": "images/IMG-20261216-WA0062.jpg",
     "precios": {
       "USD": 48,
       "EUR": null,
@@ -824,7 +851,7 @@ window.COMBOS = [
     "nombre": "Combo cafetera + sandwichera",
     "categoria": "Combo",
     "descripcion": "Cafetera + sandwichera",
-    "imagen": "images/combo-003.svg",
+    "imagen": "images/IMG-20261216-WA0033.jpg",
     "precios": {
       "USD": 53,
       "EUR": null,
@@ -838,7 +865,7 @@ window.COMBOS = [
     "nombre": "Combo Reina 7 L + arrocera 1,5 L + sandwichera",
     "categoria": "Combo",
     "descripcion": "Olla Reina + arrocera + sandwichera",
-    "imagen": "images/combo-004.svg",
+    "imagen": "images/IMG-20261216-WA0010.jpg",
     "precios": {
       "USD": 100,
       "EUR": null,
@@ -852,7 +879,7 @@ window.COMBOS = [
     "nombre": "Combo Reina 7 L + arrocera 1,5 L + batidora de cristal + molinillo",
     "categoria": "Combo",
     "descripcion": "Olla Reina + arrocera + batidora + molinillo",
-    "imagen": "images/combo-005.svg",
+    "imagen": "images/IMG-20261216-WA0012.jpg",
     "precios": {
       "USD": 110,
       "EUR": null,
@@ -866,7 +893,7 @@ window.COMBOS = [
     "nombre": "Combo Reina 7 L + arrocera 1,5 L + cafetera",
     "categoria": "Combo",
     "descripcion": "Olla Reina + arrocera + cafetera",
-    "imagen": "images/combo-006.svg",
+    "imagen": "images/IMG-20261216-WA0066.jpg",
     "precios": {
       "USD": 113,
       "EUR": null,
@@ -880,7 +907,7 @@ window.COMBOS = [
     "nombre": "Motor de agua COOFIX + presostato WAX",
     "categoria": "Combo",
     "descripcion": "Motor COOFIX + presostato WAX",
-    "imagen": "images/combo-007.svg",
+    "imagen": "images/foto-pendiente.svg",
     "precios": {
       "USD": 70,
       "EUR": null,
