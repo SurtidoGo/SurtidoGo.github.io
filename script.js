@@ -13,7 +13,7 @@
     const filtered=list;
     host.innerHTML=filtered.length?filtered.map(p=>`
       <article class="product-card">
-        <div class="product-image"><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://www.kmscn.com/uploadfile/2024/48443_162702205259618.png'"></div>
+        <div class="product-image"><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='images/foto-pendiente.svg'"></div>
         <div class="product-info"><span class="product-category">${esc(p.categoria)}</span><h3>${esc(p.nombre)}</h3>
         <p class="product-description">${esc(p.descripcion||"")}</p>
         <div class="product-price">${money(p.precios?.[currency],currency)} <small>${p.precios?.[currency]==null?"":currency}</small></div>
@@ -81,7 +81,7 @@
   function showSlide(i){
     if(!slides.length)return;slideIndex=(i+slides.length)%slides.length;const s=slides[slideIndex];
     $("#heroKicker").textContent=s.kicker||"SURTIDOGO";$("#heroTitle").innerHTML=s.titulo||"";$("#heroText").textContent=s.texto||"";
-    $("#heroLink").textContent=s.boton||"Ver más";$("#heroLink").href=s.enlace||"#ofertas";$("#heroImage").src=s.imagen||"https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000";$("#heroImage").onerror=()=>{$("#heroImage").onerror=null;$("#heroImage").src="https://oechsle.vteximg.com.br/arquivos/ids/23490637-1000-1000/imageUrl_1.jpg?v=639016777132830000";};$("#heroImage").alt=s.alt||"Imagen referencial SurtidoGo";
+    $("#heroLink").textContent=s.boton||"Ver más";$("#heroLink").href=s.enlace||"#ofertas";$("#heroImage").src=s.imagen||"images/foto-pendiente.svg";$("#heroImage").onerror=()=>{$("#heroImage").onerror=null;$("#heroImage").src="images/foto-pendiente.svg";};$("#heroImage").alt=s.alt||"Imagen referencial SurtidoGo";
     $("#sliderDots").innerHTML=slides.map((_,n)=>`<button class="${n===slideIndex?"active":""}" data-slide="${n}" aria-label="Mostrar anuncio ${n+1}"></button>`).join("");
   }
   $("#sliderDots").addEventListener("click",e=>{const b=e.target.closest("[data-slide]");if(!b)return;showSlide(Number(b.dataset.slide));restartSlider();});

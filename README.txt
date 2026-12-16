@@ -30,3 +30,10 @@ Descomprime el ZIP y sube TODO el contenido de la carpeta SurtidoGo a la raíz d
 
 NOTAS
 Las opciones de iniciar sesión, crear cuenta e historial son solo estructura visual; necesitan un backend seguro para funcionar realmente. No se ha activado cobro automático.
+
+
+ACTUALIZACION TECNICA 16-12-2026:
+- Este ZIP contiene los archivos directamente en la raiz (sin carpeta contenedora). Sube el CONTENIDO completo a la raiz del repositorio GitHub Pages, reemplazando los archivos anteriores.
+- Se eliminaron las imagenes remotas de respaldo que podian mostrar fotografias antiguas si fallaba una ruta local.
+- Se agrego versionado a CSS y JavaScript para evitar cache del navegador y se establecio fondo blanco en las areas de presentacion.
+- Importante: el fondo blanco del area de la tarjeta no elimina automaticamente el fondo fotografiado dentro de cada foto original. Para cumplir ese acabado de catalogo, las fotos necesitan recorte/edicion individual; no se debe confundir con poner un rectangulo blanco detras.
