@@ -1,4 +1,9 @@
 window.STORE_CONFIG = {storeName:"SurtidoGo",whatsapp:"5358890666"};
+window.PROMO_SLIDES = [
+  {kicker:"SURTIDOGO",titulo:"Productos para tu hogar.",texto:"Explora nuestro catálogo y consulta disponibilidad por WhatsApp.",boton:"Ver catálogo",enlace:"#catalogo",imagen:"images/product-001.svg",alt:"Imagen referencial de cocina"},
+  {kicker:"COMBOS ESPECIALES",titulo:"Ahorra comprando en conjunto.",texto:"Descubre nuestras combinaciones y consulta las opciones disponibles.",boton:"Ver combos",enlace:"#combos",imagen:"images/combo-001.svg",alt:"Imagen referencial de combo"},
+  {kicker:"ATENCIÓN POR WHATSAPP",titulo:"Estamos para ayudarte.",texto:"Consulta detalles, disponibilidad y condiciones de entrega.",boton:"Contactar",enlace:"#aceites",imagen:"images/product-013.svg",alt:"Imagen referencial de producto"}
+];
 window.PRODUCTS = [
   {
     "id": "sg-001",

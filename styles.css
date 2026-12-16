@@ -4,71 +4,12 @@
 
 @media(max-width:600px){.cart-drawer{padding:18px 16px}.cart-head h2{font-size:22px}.cart-item{grid-template-columns:66px 1fr auto;gap:11px}.cart-item img{width:66px;height:66px}.cart-item strong{font-size:13px}.cart-item small{font-size:11px}.quantity{gap:11px}.quantity button{width:28px;height:28px}.cart-bottom{padding-top:17px}.cart-bottom p{font-size:14px}.send-order{border-radius:24px;padding:15px;font-size:13px}.product-card .product-tag{font-size:10px}.section-heading{align-items:center}.see-all{font-size:12px}}
 
-
-/* Ajustes visuales SurtidoGo: tarjetas limpias, categorías separadas y banner sin imagen gigante */
-.hero{grid-template-columns:1.05fr .95fr;min-height:340px;padding-top:38px;padding-bottom:28px}
-.hero-copy{max-width:560px}
-.hero-visual{height:260px;max-width:490px;width:100%;margin:auto;position:relative;border-radius:26px;background:linear-gradient(145deg,#edf5ff,#f9fbff);border:1px solid #e0ebf6;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.hero-visual:before,.hero-visual:after{content:"";position:absolute;border-radius:50%;background:#dceaff;opacity:.7}
-.hero-visual:before{width:210px;height:210px;right:-55px;top:-75px}
-.hero-visual:after{width:170px;height:170px;left:-60px;bottom:-90px;background:#fff0bd}
-.hero-visual-card{position:absolute;z-index:1;background:#fff;border:1px solid #e5edf5;border-radius:15px;box-shadow:0 12px 28px #163b5b12;display:flex;align-items:center;gap:9px;padding:11px 14px;color:#173b5c}
-.hero-visual-card-main{width:66%;min-height:92px;left:17%;top:78px;display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:17px 19px}
-.hero-visual-card-main strong{font-size:19px}
-.hero-visual-card-main small{font-size:11px;color:#728395}
-.hero-visual-icon{font-size:30px;color:#1e69ad}
-.hero-visual-card-kitchen{left:7%;top:22px}
-.hero-visual-card-tools{right:6%;top:30px}
-.hero-visual-card-water{right:8%;bottom:25px}
-.hero-visual-card>span{font-size:21px;color:#1d69aa}
-.hero-visual-card b{font-size:11px}
-.slider-dots{display:none}
-.product-card{display:flex;flex-direction:column}
-.product-image{height:190px;background:#fff;border-bottom:1px solid #eef2f6;display:flex;align-items:center;justify-content:center;padding:14px}
-.product-image img{display:block;width:100%;height:100%;object-fit:contain;padding:0}
+/* Ajustes de catálogo: fotografías vectoriales locales y jerarquía clara */
 .product-tag{display:none!important}
-.product-info{display:flex;flex-direction:column;flex:1;padding:14px}
-.product-category{display:inline-flex;align-self:flex-start;background:#f0f5fb;color:#54718c;border-radius:20px;padding:4px 9px;font-size:9px;letter-spacing:.45px;font-weight:800;margin-bottom:5px}
-.product-info h3{font-size:14px;line-height:1.35;margin:4px 0 8px;min-height:38px}
-.product-description{font-size:11px;line-height:1.5;min-height:34px}
-.product-price{font-size:18px;margin:13px 0 12px}
-.add-button{margin-top:auto;border-radius:8px}
-.promo-section{position:relative;overflow:hidden;min-height:180px;background:linear-gradient(115deg,#082b49,#104c78);padding:30px 34px}
-.promo-copy{position:relative;z-index:1;max-width:760px}
-.promo-label{display:inline-block;color:#f6d46b;font-size:9px;letter-spacing:1.3px;font-weight:900;margin-bottom:7px}
-.promo-section h2{font-size:25px;margin:5px 0 9px}
-.promo-section p{font-size:13px;max-width:600px}
-.promo-topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
-.promo-topics span{border:1px solid #ffffff48;border-radius:30px;padding:7px 12px;color:#fff;font-size:10px;font-weight:700}
-.promo-mark{position:absolute;right:40px;top:50%;transform:translateY(-50%);width:120px;height:120px;border:1px solid #ffffff35;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;background:#ffffff0a}
-.promo-mark span{font-size:34px;font-weight:900;letter-spacing:-2px}
-.promo-mark small{font-size:8px;letter-spacing:1.5px;color:#f6d46b;font-weight:800}
-@media(max-width:760px){
- .hero{grid-template-columns:1fr;gap:15px;min-height:0;padding:29px 18px 22px}
- .hero-visual{height:205px;max-width:440px}
- .hero-visual-card-main{top:59px;min-height:80px}
- .hero-visual-card-main strong{font-size:16px}
- .hero-visual-card-kitchen{top:12px;left:5%}
- .hero-visual-card-tools{top:16px;right:4%}
- .hero-visual-card-water{bottom:14px;right:5%}
- .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));display:grid;gap:11px;overflow:visible;padding:0}
- .product-card{width:auto;min-width:0;flex:auto;scroll-snap-align:unset}
- .product-image{height:145px;padding:10px}
- .product-info{padding:10px}
- .product-info h3{font-size:12px;min-height:44px}
- .product-description{font-size:10px;min-height:39px}
- .product-price{font-size:16px}
- .promo-section{margin:18px 14px 30px;padding:23px 20px;min-height:0}
- .promo-section h2{font-size:21px;max-width:280px}
- .promo-section p{font-size:11px;max-width:290px}
- .promo-mark{right:15px;top:19px;transform:none;width:62px;height:62px}
- .promo-mark span{font-size:20px}
- .promo-mark small{font-size:6px}
- .promo-topics{max-width:280px}
-}
-@media(max-width:380px){
- .product-grid{grid-template-columns:1fr}
- .product-image{height:180px}
- .hero-visual-card-main{width:72%;left:14%}
- .promo-mark{opacity:.65}
-}
+.product-image{background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product-image img{display:block;width:100%;height:100%;object-fit:contain;padding:7px}
+.full-catalog{background:#fbfdff;border-top:1px solid #e8eef4;border-bottom:1px solid #e8eef4}
+.full-catalog .product-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));overflow:visible;padding:0;scroll-snap-type:none}
+.full-catalog .product-card{width:auto;min-width:0;flex:initial}
+@media(max-width:850px){.full-catalog .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.full-catalog .product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;overflow:visible;padding:0}.full-catalog .product-card{width:auto;min-width:0;flex:initial}.full-catalog .product-image{height:145px}.full-catalog .product-info{padding:10px}.full-catalog .product-info h3{font-size:12px}.full-catalog .product-description{font-size:10px;min-height:36px}.full-catalog .product-price{font-size:15px}.full-catalog .add-button{font-size:10px;padding:10px 5px}}

@@ -35,9 +35,9 @@ CATALOGO SurtidoGo - actualización
 - La sección de aceites queda preparada, pendiente de recibir nombres, marcas y precios.
 - El artículo de 55 USD sin nombre se muestra como producto pendiente de identificar.
 
-ACTUALIZACION VISUAL
-- Se eliminó la imagen externa gigante del banner principal.
-- El espacio de campañas queda reservado para remesas, recargas móviles y promociones futuras; no contiene fotografías invasivas.
-- Se quitó la etiqueta amarilla superpuesta en las fotos y la categoría ahora aparece una sola vez, separada del nombre.
-- Se mejoró la cuadrícula móvil para mostrar tarjetas en dos columnas y mantener proporciones.
-- Las imágenes SVG que acompañan esta versión siguen siendo ilustraciones provisionales, no fotografías reales de los modelos. Deben sustituirse por fotos autorizadas del proveedor o fotos propias antes de publicar el catálogo como definitivo.
+
+ACTUALIZACION DE CATALOGO:
+- Inicio muestra solo 4 productos destacados.
+- Ver catalogo lleva a Todos nuestros productos con el inventario completo.
+- Las miniaturas son ilustraciones vectoriales locales de referencia, no fotografias exactas de los modelos.
+- Los archivos de imagen estan dentro de /images y usan rutas relativas para GitHub Pages.

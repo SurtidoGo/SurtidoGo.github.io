@@ -12,14 +12,20 @@
     const filtered=list.filter(p=>`${p.nombre} ${p.categoria} ${p.descripcion}`.toLowerCase().includes(search));
     host.innerHTML=filtered.length?filtered.map(p=>`
       <article class="product-card">
-        <div class="product-image"><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='images/placeholder.svg'"></div>
+        <div class="product-image"><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" onerror="this.onerror=null;this.src='images/product-001.svg'"></div>
         <div class="product-info"><span class="product-category">${esc(p.categoria)}</span><h3>${esc(p.nombre)}</h3>
         <p class="product-description">${esc(p.descripcion||"")}</p>
         <div class="product-price">${money(p.precios?.[currency],currency)} <small>${p.precios?.[currency]==null?"":currency}</small></div>
         <button class="add-button" data-add="${esc(p.id)}">Agregar al carrito</button></div>
       </article>`).join(""):`<div class="empty-results">No encontramos coincidencias. Prueba otra búsqueda o consúltanos por WhatsApp.</div>`;
   }
-  function renderAll(){renderCards(window.PRODUCTS||[],"#productGrid");renderCards(window.COMBOS||[],"#comboGrid");renderCards(window.MOTOR_OILS||[],"#oilGrid");}
+  function renderAll(){
+    const all=window.PRODUCTS||[];
+    renderCards(all.slice(0,4),"#productGrid");
+    renderCards(all,"#allProductsGrid");
+    renderCards(window.COMBOS||[],"#comboGrid");
+    renderCards(window.MOTOR_OILS||[],"#oilGrid");
+  }
   function renderCart(){
     const count=cart.reduce((n,x)=>n+x.qty,0);$("#cartCount").textContent=count;$("#mobileCartCount").textContent=count;
     $("#cartItems").innerHTML=cart.length?cart.map(item=>{const p=products.find(x=>x.id===item.id);return `<div class="cart-item"><img src="${esc(p.imagen)}" alt=""><div><strong>${esc(p.nombre)}</strong><small>${money(p.precios?.[currency],currency)} · ${currency}</small><div class="quantity"><button data-minus="${esc(p.id)}">−</button><span>${item.qty}</span><button data-plus="${esc(p.id)}">+</button></div></div><button class="remove-item" data-remove="${esc(p.id)}" aria-label="Eliminar">×</button></div>`}).join(""):`<div class="empty-cart">Tu carrito está vacío.</div>`;
@@ -58,5 +64,15 @@
   ["#footerWhatsApp","#promoWhatsApp","#menuSupport","#mobileWhatsApp"].forEach(sel=>{const el=$(sel);if(el)el.href=wa(contactMsg);});
   $("#year").textContent=new Date().getFullYear();
 
-  renderAll();renderCart();
+  // Carrusel publicitario editable desde products.js. Cambia cada 4,5 segundos.
+  const slides=window.PROMO_SLIDES||[];let slideIndex=0,slideTimer;
+  function showSlide(i){
+    if(!slides.length)return;slideIndex=(i+slides.length)%slides.length;const s=slides[slideIndex];
+    $("#heroKicker").textContent=s.kicker||"SURTIDOGO";$("#heroTitle").innerHTML=s.titulo||"";$("#heroText").textContent=s.texto||"";
+    $("#heroLink").textContent=s.boton||"Ver más";$("#heroLink").href=s.enlace||"#ofertas";$("#heroImage").src=s.imagen||"images/product-001.svg";$("#heroImage").onerror=()=>{$("#heroImage").onerror=null;$("#heroImage").src="images/product-001.svg";};$("#heroImage").alt=s.alt||"Imagen referencial SurtidoGo";
+    $("#sliderDots").innerHTML=slides.map((_,n)=>`<button class="${n===slideIndex?"active":""}" data-slide="${n}" aria-label="Mostrar anuncio ${n+1}"></button>`).join("");
+  }
+  $("#sliderDots").addEventListener("click",e=>{const b=e.target.closest("[data-slide]");if(!b)return;showSlide(Number(b.dataset.slide));restartSlider();});
+  function restartSlider(){clearInterval(slideTimer);if(slides.length>1)slideTimer=setInterval(()=>showSlide(slideIndex+1),4500);}
+  showSlide(0);restartSlider();renderAll();renderCart();
 })();
