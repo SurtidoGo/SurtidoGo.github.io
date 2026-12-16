@@ -25,3 +25,12 @@ El menú incluye la estructura visual de acceso, cuenta e historial, pero esas o
 PEDIDOS Y PAGOS
 El carrito genera un mensaje con los productos y cantidades y lo abre en WhatsApp. La web no procesa pagos ni confirma automáticamente inventario. Precio final, disponibilidad, método de pago y entrega se confirman directamente con el cliente.
 Las fotografías actuales son ilustrativas: reemplázalas por las fotos reales antes de publicar el catálogo comercial.
+
+
+CATALOGO SurtidoGo - actualización
+- Se cargaron los productos y combos facilitados por el usuario.
+- Los precios publicados están calculados en USD según el margen acordado.
+- EUR y CUP quedan sin precio hasta que el usuario defina sus tasas.
+- Las imágenes actuales son ilustraciones referenciales sobre fondo blanco, no fotografías verificadas de los modelos exactos.
+- La sección de aceites queda preparada, pendiente de recibir nombres, marcas y precios.
+- El artículo de 55 USD sin nombre se muestra como producto pendiente de identificar.
