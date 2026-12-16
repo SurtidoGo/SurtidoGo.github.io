@@ -51,3 +51,10 @@ Corrección de búsqueda: el buscador filtra únicamente el catálogo completo d
 
 
 ACTUALIZACION: La búsqueda desde la portada abre catalogo.html con una página independiente de resultados. El enlace 'Ver catálogo' también abre el catálogo completo. Subir catalogo.html y catalogo.js junto con los archivos existentes.
+
+
+ACTUALIZACIÓN DEL CARRITO
+- En la página de resultados, cada producto se añade con el botón “Agregar al carrito”.
+- El contador del carrito se actualiza en el catálogo y la selección se conserva al volver a la portada mediante almacenamiento local del navegador.
+- Desde el catálogo, toca el icono del carrito para volver a la tienda y abrir el pedido.
+- El mensaje de WhatsApp incluye productos, cantidades, precios y total estimado cuando todos los precios están disponibles en la moneda seleccionada.

@@ -2,7 +2,8 @@
   const $ = (s) => document.querySelector(s);
   const config = window.STORE_CONFIG || {storeName:"SurtidoGo",whatsapp:"5358890666"};
   const products = [...(window.PRODUCTS||[]), ...(window.COMBOS||[]), ...(window.MOTOR_OILS||[])];
-  let currency = "USD", cart = [];
+  let currency = "USD", cart = (()=>{try{return JSON.parse(localStorage.getItem("surtidogo_cart")||"[]")}catch(_){return []}})();
+  const saveCart = () => { try{localStorage.setItem("surtidogo_cart",JSON.stringify(cart));}catch(_){} };
   const money = (v,c) => v == null || v === "" ? "Consultar precio" : new Intl.NumberFormat("es", {style:"currency",currency:c,maximumFractionDigits:2}).format(Number(v));
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const wa = msg => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(msg)}`;
@@ -28,6 +29,7 @@
     renderCards(window.MOTOR_OILS||[],"#oilGrid",{filter:false,showEmpty:false});
   }
   function renderCart(){
+    saveCart();
     const count=cart.reduce((n,x)=>n+x.qty,0);$("#cartCount").textContent=count;$("#mobileCartCount").textContent=count;
     $("#cartItems").innerHTML=cart.length?cart.map(item=>{const p=products.find(x=>x.id===item.id);return `<div class="cart-item"><img src="${esc(p.imagen)}" alt=""><div><strong>${esc(p.nombre)}</strong><small>${money(p.precios?.[currency],currency)} · ${currency}</small><div class="quantity"><button data-minus="${esc(p.id)}">−</button><span>${item.qty}</span><button data-plus="${esc(p.id)}">+</button></div></div><button class="remove-item" data-remove="${esc(p.id)}" aria-label="Eliminar">×</button></div>`}).join(""):`<div class="empty-cart">Tu carrito está vacío.</div>`;
     const priced=cart.length&&cart.every(i=>products.find(p=>p.id===i.id)?.precios?.[currency]!=null);
@@ -43,7 +45,10 @@
   function sendOrder(){
     if(!cart.length){toast("Añade al menos un producto.");return;}
     const lines=cart.map(i=>{const p=products.find(x=>x.id===i.id);return `• ${p.nombre} x${i.qty} — ${money(p.precios?.[currency],currency)}`;});
-    const msg=`Hola, SurtidoGo. Quisiera realizar esta solicitud de pedido:\n\n${lines.join("\n")}\n\nMoneda preferida: ${currency}\n\nPor favor, confirmen disponibilidad, precio final y condiciones de entrega.`;
+    const priced=cart.every(i=>products.find(p=>p.id===i.id)?.precios?.[currency]!=null);
+    const total=cart.reduce((sum,i)=>sum+(Number(products.find(p=>p.id===i.id)?.precios?.[currency])||0)*i.qty,0);
+    const totalLine=priced?`Total estimado del pedido: ${money(total,currency)}`:"Total del pedido: pendiente de confirmar";
+    const msg=`Hola, SurtidoGo. Quisiera realizar esta solicitud de pedido:\n\n${lines.join("\n")}\n\n${totalLine}\nMoneda preferida: ${currency}\n\nPor favor, confirmen disponibilidad, precio final y condiciones de entrega.`;
     window.open(wa(msg),"_blank","noopener,noreferrer");
   }
   document.addEventListener("click",e=>{
@@ -82,4 +87,5 @@
   $("#sliderDots").addEventListener("click",e=>{const b=e.target.closest("[data-slide]");if(!b)return;showSlide(Number(b.dataset.slide));restartSlider();});
   function restartSlider(){clearInterval(slideTimer);if(slides.length>1)slideTimer=setInterval(()=>showSlide(slideIndex+1),4500);}
   showSlide(0);restartSlider();renderAll();renderCart();
+  if(window.location.hash==="#carrito")openCart();
 })();

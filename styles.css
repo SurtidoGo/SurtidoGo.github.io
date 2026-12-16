@@ -25,3 +25,5 @@
 .full-catalog .section-heading h1 { margin:6px 0 8px; }
 .full-catalog .empty-results { grid-column:1/-1; padding:24px; text-align:center; }
 .full-catalog .add-button { display:inline-flex; align-items:center; justify-content:center; text-decoration:none; }
+
+.catalog-cart{display:inline-flex;align-items:center;gap:6px;text-decoration:none}.catalog-cart b{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 5px;border-radius:20px;background:#0862ce;color:#fff;font-size:11px}
