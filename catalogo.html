@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061d2d">
+  <meta name="description" content="Busca productos en el catálogo de SurtidoGo.">
+  <title>Catálogo | SurtidoGo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="products.js" defer></script>
+  <script src="catalogo.js" defer></script>
+</head>
+<body>
+  <div class="top-strip">SurtidoGo · Productos para tu hogar y mucho más</div>
+  <header class="site-header">
+    <a class="brand" href="index.html#inicio" aria-label="SurtidoGo, inicio">
+      <span class="brand-mark">S</span><span class="brand-name">SURTIDOGO<small>TODO LO QUE BUSCAS</small></span>
+    </a>
+    <div class="header-tools">
+      <a class="header-cart" href="index.html#combos" aria-label="Volver a la tienda">⌂</a>
+    </div>
+    <form class="search-bar" id="catalogSearchForm">
+      <span>⌕</span><input id="catalogSearchInput" name="q" type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+      <button type="submit" aria-label="Buscar">Buscar</button>
+    </form>
+  </header>
+  <nav class="category-nav" aria-label="Secciones principales">
+    <a href="index.html#electrodomesticos">Electrodomésticos</a>
+    <a href="index.html#combos">Combos</a>
+    <a href="index.html#aceites">Aceites para motor</a>
+    <a href="index.html#ofertas">Ofertas</a>
+  </nav>
+  <main class="catalog-section full-catalog" style="min-height:65vh">
+    <div class="section-heading">
+      <div><span class="eyebrow">CATÁLOGO SURTIDOGO</span><h1 id="resultsTitle">Todos los productos</h1>
+      <p id="resultsSummary">Explora los productos disponibles o realiza otra búsqueda.</p></div>
+      <a href="index.html" class="see-all">Volver al inicio ›</a>
+    </div>
+    <div class="catalog-controls">
+      <label class="currency-control">Moneda
+        <select id="resultsCurrency"><option value="USD">USD</option><option value="EUR">EUR</option><option value="CUP">CUP</option></select>
+      </label>
+    </div>
+    <div class="product-grid" id="resultsGrid"></div>
+    <p id="noResults" class="empty-results" hidden>No encontramos coincidencias. Prueba otra búsqueda o consúltanos por WhatsApp.</p>
+  </main>
+  <footer class="site-footer"><div><strong>SURTIDOGO</strong><p>Todo lo que buscas.</p></div><a href="index.html">Volver a la tienda</a></footer>
+</body>
+</html>

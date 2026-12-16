@@ -2,14 +2,14 @@
   const $ = (s) => document.querySelector(s);
   const config = window.STORE_CONFIG || {storeName:"SurtidoGo",whatsapp:"5358890666"};
   const products = [...(window.PRODUCTS||[]), ...(window.COMBOS||[]), ...(window.MOTOR_OILS||[])];
-  let currency = "USD", cart = [], search = "";
+  let currency = "USD", cart = [];
   const money = (v,c) => v == null || v === "" ? "Consultar precio" : new Intl.NumberFormat("es", {style:"currency",currency:c,maximumFractionDigits:2}).format(Number(v));
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const wa = msg => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(msg)}`;
   function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),1900);}
   function renderCards(list,target,{filter=true,showEmpty=true}={}){
     const host=$(target); if(!host)return;
-    const filtered=filter?list.filter(p=>`${p.nombre} ${p.categoria} ${p.descripcion}`.toLowerCase().includes(search)):list;
+    const filtered=list;
     host.innerHTML=filtered.length?filtered.map(p=>`
       <article class="product-card">
         <div class="product-image"><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://www.kmscn.com/uploadfile/2024/48443_162702205259618.png'"></div>
@@ -21,9 +21,8 @@
   }
   function renderAll(){
     const all=window.PRODUCTS||[];
-    // La portada mantiene sus 4 destacados; la búsqueda se muestra una sola vez en el catálogo completo.
+    // La portada muestra solo 4 destacados. El catálogo completo vive en catalogo.html.
     renderCards(all.slice(0,4),"#productGrid",{filter:false,showEmpty:false});
-    renderCards(all,"#allProductsGrid",{filter:true,showEmpty:true});
     // Combos y aceites son secciones independientes: no deben recibir el filtro del buscador.
     renderCards(window.COMBOS||[],"#comboGrid",{filter:false,showEmpty:false});
     renderCards(window.MOTOR_OILS||[],"#oilGrid",{filter:false,showEmpty:false});
@@ -54,7 +53,13 @@
     if(control){const id=control.dataset.plus||control.dataset.minus||control.dataset.remove;const item=cart.find(x=>x.id===id);if(remove)cart=cart.filter(x=>x.id!==id);else if(plus)item.qty++;else if(--item.qty<=0)cart=cart.filter(x=>x.id!==id);renderCart();}
     const info=e.target.closest("[data-info]");if(info)toast(info.dataset.info);
   });
-  $("#searchInput").addEventListener("input",e=>{search=e.target.value.trim().toLowerCase();renderAll();});
+  const homeSearchForm=$("#homeSearchForm");
+  if(homeSearchForm) homeSearchForm.addEventListener("submit",e=>{
+    e.preventDefault();
+    const term=$("#searchInput").value.trim();
+    if(term) window.location.href=`catalogo.html?q=${encodeURIComponent(term)}`;
+    else window.location.href="catalogo.html";
+  });
   $("#currencySelect").addEventListener("change",e=>{currency=e.target.value;$("#cartCurrency").value=currency;renderAll();renderCart();});
   $("#cartCurrency").addEventListener("change",e=>{currency=e.target.value;$("#currencySelect").value=currency;renderAll();renderCart();});
   $("#openCart").addEventListener("click",openCart);$("#mobileOpenCart").addEventListener("click",openCart);

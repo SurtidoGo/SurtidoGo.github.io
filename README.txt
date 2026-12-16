@@ -48,3 +48,6 @@ Las tarjetas usan fotografías de productos genéricos encontradas en búsquedas
 
 
 Corrección de búsqueda: el buscador filtra únicamente el catálogo completo de productos. La portada conserva sus cuatro destacados y las secciones de combos y aceites permanecen independientes. El aviso de “No encontramos coincidencias” aparece una sola vez, dentro del catálogo completo.
+
+
+ACTUALIZACION: La búsqueda desde la portada abre catalogo.html con una página independiente de resultados. El enlace 'Ver catálogo' también abre el catálogo completo. Subir catalogo.html y catalogo.js junto con los archivos existentes.
