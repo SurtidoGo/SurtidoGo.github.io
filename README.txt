@@ -45,3 +45,6 @@ ACTUALIZACION DE CATALOGO:
 
 IMÁGENES DE REFERENCIA:
 Las tarjetas usan fotografías de productos genéricos encontradas en búsquedas web. No representan necesariamente la marca/modelo exacto del inventario. Las imágenes se cargan desde sus sitios de origen mediante URL externas; se requiere conexión a Internet. Algunos sitios pueden impedir la carga externa o cambiar sus enlaces.
+
+
+Corrección de búsqueda: el buscador filtra únicamente el catálogo completo de productos. La portada conserva sus cuatro destacados y las secciones de combos y aceites permanecen independientes. El aviso de “No encontramos coincidencias” aparece una sola vez, dentro del catálogo completo.

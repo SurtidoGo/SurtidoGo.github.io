@@ -7,9 +7,9 @@
   const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const wa = msg => `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(msg)}`;
   function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),1900);}
-  function renderCards(list,target){
+  function renderCards(list,target,{filter=true,showEmpty=true}={}){
     const host=$(target); if(!host)return;
-    const filtered=list.filter(p=>`${p.nombre} ${p.categoria} ${p.descripcion}`.toLowerCase().includes(search));
+    const filtered=filter?list.filter(p=>`${p.nombre} ${p.categoria} ${p.descripcion}`.toLowerCase().includes(search)):list;
     host.innerHTML=filtered.length?filtered.map(p=>`
       <article class="product-card">
         <div class="product-image"><img src="${esc(p.imagen)}" alt="${esc(p.nombre)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='https://www.kmscn.com/uploadfile/2024/48443_162702205259618.png'"></div>
@@ -17,14 +17,16 @@
         <p class="product-description">${esc(p.descripcion||"")}</p>
         <div class="product-price">${money(p.precios?.[currency],currency)} <small>${p.precios?.[currency]==null?"":currency}</small></div>
         <button class="add-button" data-add="${esc(p.id)}">Agregar al carrito</button></div>
-      </article>`).join(""):`<div class="empty-results">No encontramos coincidencias. Prueba otra búsqueda o consúltanos por WhatsApp.</div>`;
+      </article>`).join(""):(showEmpty?`<div class="empty-results">No encontramos coincidencias. Prueba otra búsqueda o consúltanos por WhatsApp.</div>`:"");
   }
   function renderAll(){
     const all=window.PRODUCTS||[];
-    renderCards(all.slice(0,4),"#productGrid");
-    renderCards(all,"#allProductsGrid");
-    renderCards(window.COMBOS||[],"#comboGrid");
-    renderCards(window.MOTOR_OILS||[],"#oilGrid");
+    // La portada mantiene sus 4 destacados; la búsqueda se muestra una sola vez en el catálogo completo.
+    renderCards(all.slice(0,4),"#productGrid",{filter:false,showEmpty:false});
+    renderCards(all,"#allProductsGrid",{filter:true,showEmpty:true});
+    // Combos y aceites son secciones independientes: no deben recibir el filtro del buscador.
+    renderCards(window.COMBOS||[],"#comboGrid",{filter:false,showEmpty:false});
+    renderCards(window.MOTOR_OILS||[],"#oilGrid",{filter:false,showEmpty:false});
   }
   function renderCart(){
     const count=cart.reduce((n,x)=>n+x.qty,0);$("#cartCount").textContent=count;$("#mobileCartCount").textContent=count;
