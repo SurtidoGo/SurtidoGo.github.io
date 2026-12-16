@@ -1,25 +1,27 @@
-# Tienda de electrodomésticos — versión inicial
+SURTIDOGO — primera versión de la tienda
 
-## Archivos
-- `index.html`: estructura de la tienda.
-- `styles.css`: diseño adaptable a móviles y ordenadores.
-- `products.js`: catálogo editable; aquí se cambian productos, imágenes y precios.
-- `script.js`: filtros, carrito y pedidos por WhatsApp.
+ARCHIVOS
+- index.html: estructura y secciones de la tienda.
+- styles.css: diseño adaptable a móvil y ordenador.
+- products.js: anuncios del carrusel y catálogo editable.
+- script.js: buscador, moneda, carrito, menú y envío de pedidos por WhatsApp.
 
-## Antes de publicar
-1. Abre `products.js`.
-2. Sustituye los productos de ejemplo por los productos reales.
-3. Cambia las imágenes por tus fotografías, idealmente dentro de una carpeta `images/`.
-4. Introduce los precios reales en `CUP`, `USD` y `EUR`. Si no conoces un precio, deja `null`.
-5. Confirma que el teléfono de WhatsApp en `STORE_CONFIG.whatsapp` es correcto: `5358890666`.
+CÓMO PERSONALIZAR EL CATÁLOGO
+1. Abre products.js.
+2. Edita PRODUCTS para electrodomésticos.
+3. Edita COMBOS para los combos.
+4. Edita MOTOR_OILS para aceites de motor.
+5. Sustituye cada URL de imagen por la ruta de tu fotografía, por ejemplo images/nevera.jpg.
+6. Escribe los precios como números en USD, EUR y CUP. Si todavía no tienes un precio, deja null.
+7. Para cambiar los anuncios, edita PROMO_SLIDES. El carrusel cambia automáticamente cada 4,5 segundos.
+8. Verifica el número de WhatsApp en STORE_CONFIG.whatsapp. Actualmente está configurado como 5358890666.
 
-## Publicar con GitHub Pages
-1. Crea un repositorio público nuevo, por ejemplo `tienda-electrodomesticos`.
-2. Sube los cuatro archivos a la raíz del repositorio.
-3. Ve a Settings → Pages.
-4. En Build and deployment, selecciona Deploy from a branch, rama `main`, carpeta `/ (root)`.
-5. Guarda y espera a que termine el despliegue.
+PUBLICAR EN GITHUB PAGES
+Sube index.html, styles.css, products.js y script.js a la raíz del repositorio (y crea images/ para tus fotos). En Settings > Pages selecciona Deploy from a branch, rama main y carpeta /(root).
 
-La tienda no procesa pagos ni confirma inventario automáticamente. El cliente envía una solicitud por WhatsApp y allí se confirman precio final, disponibilidad, pago y entrega.
+IMPORTANTE SOBRE CUENTAS
+El menú incluye la estructura visual de acceso, cuenta e historial, pero esas opciones no son cuentas reales todavía. GitHub Pages es alojamiento estático y no guarda de forma segura usuarios, contraseñas ni historial privado. Para activar registro, inicio de sesión y pedidos guardados habrá que conectar un backend/servicio de autenticación, por ejemplo Supabase, y configurarlo correctamente.
 
-Las imágenes actuales son ilustrativas para la maqueta. Reemplázalas por fotografías de los productos reales antes de anunciar la tienda.
+PEDIDOS Y PAGOS
+El carrito genera un mensaje con los productos y cantidades y lo abre en WhatsApp. La web no procesa pagos ni confirma automáticamente inventario. Precio final, disponibilidad, método de pago y entrega se confirman directamente con el cliente.
+Las fotografías actuales son ilustrativas: reemplázalas por las fotos reales antes de publicar el catálogo comercial.
