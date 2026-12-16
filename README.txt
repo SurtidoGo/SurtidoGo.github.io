@@ -41,3 +41,7 @@ ACTUALIZACION DE CATALOGO:
 - Ver catalogo lleva a Todos nuestros productos con el inventario completo.
 - Las miniaturas son ilustraciones vectoriales locales de referencia, no fotografias exactas de los modelos.
 - Los archivos de imagen estan dentro de /images y usan rutas relativas para GitHub Pages.
+
+
+IMÁGENES DE REFERENCIA:
+Las tarjetas usan fotografías de productos genéricos encontradas en búsquedas web. No representan necesariamente la marca/modelo exacto del inventario. Las imágenes se cargan desde sus sitios de origen mediante URL externas; se requiere conexión a Internet. Algunos sitios pueden impedir la carga externa o cambiar sus enlaces.
