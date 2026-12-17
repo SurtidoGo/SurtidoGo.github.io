@@ -1,0 +1,37 @@
+SURTIDOGO — PAQUETE PARA GITHUB PAGES
+
+CONTENIDO
+Este ZIP contiene la web completa en la raiz: index.html, catalogo.html, products.js,
+script.js, catalogo.js, styles.css, images/ y fotos-inventario.html.
+Incluye 56 productos, 7 combos y las 64 fotografias originales del inventario.
+
+COMO SUBIRLO SIN CREAR UNA CARPETA EXTRA
+1. Descarga y descomprime este ZIP.
+2. En tu repositorio de GitHub, entra en la rama main.
+3. Sube TODO el contenido que está dentro del ZIP (no la carpeta contenedora):
+   index.html debe quedar directamente en la raiz del repositorio.
+4. Acepta reemplazar los archivos existentes y conserva la carpeta images completa.
+5. En Settings > Pages configura: Deploy from a branch / main / /(root).
+6. Guarda y espera a que termine el despliegue. Puede tardar unos minutos.
+
+COMPROBACIONES INCLUIDAS
+- index.html está en la raiz y se llama exactamente así.
+- Las referencias a imágenes del catálogo son locales (images/...), sin depender de
+  servidores externos para las fotos de productos.
+- Se comprobaron las rutas locales de los 56 productos y 7 combos.
+- .nojekyll está incluido y los enlaces CSS/JS tienen un identificador de versión nuevo.
+- Las tarjetas reservan fondo blanco y muestran la imagen con object-fit: contain para
+  mantenerla centrada y completa sin deformarla.
+
+IMPORTANTE SOBRE LAS FOTOGRAFIAS
+Las 64 fotos originales se conservan. El inventario marca algunas identificaciones como
+provisionales o pendientes; no se inventaron modelos ni se sustituyeron por imágenes web
+que pudieran corresponder a otra variante. Las capturas de búsqueda adjuntas se revisaron
+como referencias visuales, pero no se usaron para reasignar a ciegas cada foto porque varias
+capturas muestran resultados alternativos o repetidos. Los combos siguen representados
+como conjuntos completos, sin separar sus componentes.
+
+NOTAS DE FUNCIONAMIENTO
+La tienda es estática. El carrito y el pedido por WhatsApp funcionan en el navegador; no
+hay procesamiento de pagos ni backend de cuentas. Confirma disponibilidad, precios finales
+y entrega por WhatsApp antes de aceptar pedidos.
