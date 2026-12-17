@@ -1,37 +1,21 @@
 SURTIDOGO — PAQUETE PARA GITHUB PAGES
 
-CONTENIDO
-Este ZIP contiene la web completa en la raiz: index.html, catalogo.html, products.js,
-script.js, catalogo.js, styles.css, images/ y fotos-inventario.html.
-Incluye 56 productos, 7 combos y las 64 fotografias originales del inventario.
+ESTE ZIP YA ESTÁ ORGANIZADO PARA PUBLICARSE DESDE LA RAÍZ DEL REPOSITORIO.
 
-COMO SUBIRLO SIN CREAR UNA CARPETA EXTRA
-1. Descarga y descomprime este ZIP.
-2. En tu repositorio de GitHub, entra en la rama main.
-3. Sube TODO el contenido que está dentro del ZIP (no la carpeta contenedora):
-   index.html debe quedar directamente en la raiz del repositorio.
-4. Acepta reemplazar los archivos existentes y conserva la carpeta images completa.
-5. En Settings > Pages configura: Deploy from a branch / main / /(root).
-6. Guarda y espera a que termine el despliegue. Puede tardar unos minutos.
+CONTENIDO PRINCIPAL:
+- index.html
+- products.js, script.js y styles.css
+- images/ (fotos originales del inventario)
+- images/fondo-blanco/ (61 recortes de las imágenes de fondo blanco que entregaste)
+- .nojekyll
 
-COMPROBACIONES INCLUIDAS
-- index.html está en la raiz y se llama exactamente así.
-- Las referencias a imágenes del catálogo son locales (images/...), sin depender de
-  servidores externos para las fotos de productos.
-- Se comprobaron las rutas locales de los 56 productos y 7 combos.
-- .nojekyll está incluido y los enlaces CSS/JS tienen un identificador de versión nuevo.
-- Las tarjetas reservan fondo blanco y muestran la imagen con object-fit: contain para
-  mantenerla centrada y completa sin deformarla.
+IMPORTANTE PARA QUE NO APAREZCA 404:
+GitHub Pages debe publicar la misma carpeta que contiene index.html. En Settings > Pages, usa Deploy from a branch, branch main y carpeta /(root), si el repositorio está configurado para publicar desde main. Si Pages publica desde /docs, coloca TODO el contenido de este ZIP dentro de docs en vez de la raíz. No mezcles las dos opciones.
 
-IMPORTANTE SOBRE LAS FOTOGRAFIAS
-Las 64 fotos originales se conservan. El inventario marca algunas identificaciones como
-provisionales o pendientes; no se inventaron modelos ni se sustituyeron por imágenes web
-que pudieran corresponder a otra variante. Las capturas de búsqueda adjuntas se revisaron
-como referencias visuales, pero no se usaron para reasignar a ciegas cada foto porque varias
-capturas muestran resultados alternativos o repetidos. Los combos siguen representados
-como conjuntos completos, sin separar sus componentes.
+SUBIDA:
+Extrae el ZIP. Sube el CONTENIDO que está dentro (no la carpeta contenedora) al mismo nivel que index.html. Debe quedar index.html junto a products.js, script.js, styles.css y la carpeta images. En GitHub, confirma los cambios (Commit changes) y espera a que termine el despliegue en Actions.
 
-NOTAS DE FUNCIONAMIENTO
-La tienda es estática. El carrito y el pedido por WhatsApp funcionan en el navegador; no
-hay procesamiento de pagos ni backend de cuentas. Confirma disponibilidad, precios finales
-y entrega por WhatsApp antes de aceptar pedidos.
+Las rutas de imágenes son relativas y respetan mayúsculas/minúsculas. Se verificó que cada ruta de imagen usada por el catálogo existe dentro de este paquete.
+
+FOTOS:
+Las 61 capturas del archivo de fondo blanco se recortaron para conservar la imagen principal del producto. Se asignaron al catálogo cuando el texto visible y la imagen correspondían al producto. Algunos emparejamientos visuales se mantienen como provisionales; los productos sin coincidencia clara conservan su fotografía original del inventario para evitar ponerles una imagen equivocada.
