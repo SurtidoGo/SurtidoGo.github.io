@@ -37,7 +37,7 @@ window.PRODUCTS = [
     "nombre": "Cocina 2 hornillas RUDENKOV",
     "categoria": "Cocina",
     "descripcion": "Gas de balita · magneto · acero inoxidable",
-    "imagen": "images/producto-01.jpg",
+    "imagen": "images/fondo-blanco/producto-01.jpg",
     "precios": {
       "USD": 25,
       "EUR": null,
@@ -51,7 +51,7 @@ window.PRODUCTS = [
     "nombre": "Sartén eléctrico MAS",
     "categoria": "Cocina",
     "descripcion": "30 × 30 cm · 110 V · 1350 W",
-    "imagen": "images/producto-02.jpg",
+    "imagen": "images/fondo-blanco/producto-02.jpg",
     "precios": {
       "USD": 45,
       "EUR": null,
@@ -79,7 +79,7 @@ window.PRODUCTS = [
     "nombre": "Freidora de aceite BOSSTECH 10 L",
     "categoria": "Cocina",
     "descripcion": "110 V · 2800 W · temperatura 50–200 °C",
-    "imagen": "images/producto-03.jpg",
+    "imagen": "images/fondo-blanco/producto-03.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -107,7 +107,7 @@ window.PRODUCTS = [
     "nombre": "Filtro de agua 16 L",
     "categoria": "Hogar",
     "descripcion": "Capacidad de 16 litros",
-    "imagen": "images/producto-07.jpg",
+    "imagen": "images/fondo-blanco/producto-07.jpg",
     "precios": {
       "USD": 38,
       "EUR": null,
@@ -121,7 +121,7 @@ window.PRODUCTS = [
     "nombre": "Breakera de 9 posiciones",
     "categoria": "Electricidad",
     "descripcion": "9 posiciones",
-    "imagen": "images/producto-08.jpg",
+    "imagen": "images/fondo-blanco/producto-08.jpg",
     "precios": {
       "USD": 12,
       "EUR": null,
@@ -135,7 +135,7 @@ window.PRODUCTS = [
     "nombre": "Ducha con mezcladora",
     "categoria": "Hogar",
     "descripcion": "Agua fría y caliente · altura 116 cm",
-    "imagen": "images/producto-09.jpg",
+    "imagen": "images/fondo-blanco/producto-09.jpg",
     "precios": {
       "USD": 68,
       "EUR": null,
@@ -149,7 +149,7 @@ window.PRODUCTS = [
     "nombre": "Batidor de mano",
     "categoria": "Cocina",
     "descripcion": "110 V · 500 W · 2 velocidades · cuchilla de 4 hojas",
-    "imagen": "images/producto-11.jpg",
+    "imagen": "images/fondo-blanco/producto-11.jpg",
     "precios": {
       "USD": 30,
       "EUR": null,
@@ -163,7 +163,7 @@ window.PRODUCTS = [
     "nombre": "Gato de patín hidráulico 2 toneladas",
     "categoria": "Herramientas",
     "descripcion": "Capacidad de 2 toneladas",
-    "imagen": "images/producto-12.jpg",
+    "imagen": "images/fondo-blanco/producto-12.jpg",
     "precios": {
       "USD": 65,
       "EUR": null,
@@ -177,7 +177,7 @@ window.PRODUCTS = [
     "nombre": "Pulidora FUTURE TECH",
     "categoria": "Herramientas",
     "descripcion": "700 W · 110 V · incluye 5 discos de corte",
-    "imagen": "images/producto-13.jpg",
+    "imagen": "images/fondo-blanco/producto-13.jpg",
     "precios": {
       "USD": 35,
       "EUR": null,
@@ -191,7 +191,7 @@ window.PRODUCTS = [
     "nombre": "Flotante automático para tanques y cisternas",
     "categoria": "Agua",
     "descripcion": "Cable de 3 metros · 110 V",
-    "imagen": "images/producto-14.jpg",
+    "imagen": "images/fondo-blanco/producto-14.jpg",
     "precios": {
       "USD": 8,
       "EUR": null,
@@ -205,7 +205,7 @@ window.PRODUCTS = [
     "nombre": "Ventilador recargable de escritorio",
     "categoria": "Hogar",
     "descripcion": "6 pulgadas · panel solar · incluye 2 bombillos",
-    "imagen": "images/producto-15.jpg",
+    "imagen": "images/fondo-blanco/producto-15.jpg",
     "precios": {
       "USD": 38,
       "EUR": null,
@@ -219,7 +219,7 @@ window.PRODUCTS = [
     "nombre": "Motor COOFIX de ½ HP",
     "categoria": "Agua",
     "descripcion": "Impelente y enrollado de cobre · 110 V",
-    "imagen": "images/producto-16.jpg",
+    "imagen": "images/fondo-blanco/producto-16.jpg",
     "precios": {
       "USD": 41,
       "EUR": null,
@@ -233,7 +233,7 @@ window.PRODUCTS = [
     "nombre": "Plancha grill Hamilton Beach",
     "categoria": "Cocina",
     "descripcion": "44 × 18 cm · 110 V",
-    "imagen": "images/producto-17.jpg",
+    "imagen": "images/fondo-blanco/producto-17.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -247,7 +247,7 @@ window.PRODUCTS = [
     "nombre": "Caja de herramientas mixta",
     "categoria": "Herramientas",
     "descripcion": "Cubos de 4 a 32 mm · llaves de 8 a 22 mm",
-    "imagen": "images/producto-18.jpg",
+    "imagen": "images/fondo-blanco/producto-18.jpg",
     "precios": {
       "USD": 70,
       "EUR": null,
@@ -261,7 +261,7 @@ window.PRODUCTS = [
     "nombre": "Cafetera eléctrica 6 tazas",
     "categoria": "Cocina",
     "descripcion": "110 V",
-    "imagen": "images/producto-19.jpg",
+    "imagen": "images/fondo-blanco/producto-19.jpg",
     "precios": {
       "USD": 33,
       "EUR": null,
@@ -275,7 +275,7 @@ window.PRODUCTS = [
     "nombre": "Ventilador de escritorio F6",
     "categoria": "Hogar",
     "descripcion": "20 000 mAh · luz LED · duración de 15 a 55 horas",
-    "imagen": "images/producto-21.jpg",
+    "imagen": "images/fondo-blanco/producto-21.jpg",
     "precios": {
       "USD": 53,
       "EUR": null,
@@ -289,7 +289,7 @@ window.PRODUCTS = [
     "nombre": "Freidora de aire ESTELECTRIC 5 L",
     "categoria": "Cocina",
     "descripcion": "110 V · 1400 W · color negro",
-    "imagen": "images/producto-22.jpg",
+    "imagen": "images/fondo-blanco/producto-22.jpg",
     "precios": {
       "USD": 53,
       "EUR": null,
@@ -303,7 +303,7 @@ window.PRODUCTS = [
     "nombre": "Presurizador SACO",
     "categoria": "Agua",
     "descripcion": "35 L/min · 1/6 HP · enrollado de cobre",
-    "imagen": "images/producto-23.jpg",
+    "imagen": "images/fondo-blanco/producto-23.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -317,7 +317,7 @@ window.PRODUCTS = [
     "nombre": "Motor SACO de 3 HP",
     "categoria": "Agua",
     "descripcion": "110 V · entrada y salida de 3 pulgadas",
-    "imagen": "images/producto-24.jpg",
+    "imagen": "images/fondo-blanco/producto-24.jpg",
     "precios": {
       "USD": 295,
       "EUR": null,
@@ -331,7 +331,7 @@ window.PRODUCTS = [
     "nombre": "Presurizador SPC",
     "categoria": "Agua",
     "descripcion": "110 V · 10 L/min · altura máxima 5 m",
-    "imagen": "images/producto-25.jpg",
+    "imagen": "images/fondo-blanco/producto-25.jpg",
     "precios": {
       "USD": 42,
       "EUR": null,
@@ -345,7 +345,7 @@ window.PRODUCTS = [
     "nombre": "Cheque plástico de 1 pulgada",
     "categoria": "Agua",
     "descripcion": "1 pulgada",
-    "imagen": "images/producto-26.jpg",
+    "imagen": "images/fondo-blanco/producto-26.jpg",
     "precios": {
       "USD": 4.5,
       "EUR": null,
@@ -359,7 +359,7 @@ window.PRODUCTS = [
     "nombre": "TV Smart Visión de 32 pulgadas",
     "categoria": "Electrónica",
     "descripcion": "HD · Android · Wi-Fi · HDMI · USB · cajita incluida",
-    "imagen": "images/producto-27.jpg",
+    "imagen": "images/fondo-blanco/producto-27.jpg",
     "precios": {
       "USD": 185,
       "EUR": null,
@@ -373,7 +373,7 @@ window.PRODUCTS = [
     "nombre": "Sandwichera Homestar",
     "categoria": "Cocina",
     "descripcion": "110 V · 750 W",
-    "imagen": "images/producto-28.jpg",
+    "imagen": "images/fondo-blanco/producto-28.jpg",
     "precios": {
       "USD": 18,
       "EUR": null,
@@ -387,7 +387,7 @@ window.PRODUCTS = [
     "nombre": "Sandwichera Grill Milexus",
     "categoria": "Cocina",
     "descripcion": "110 V · 700 W",
-    "imagen": "images/producto-30.jpg",
+    "imagen": "images/fondo-blanco/producto-30.jpg",
     "precios": {
       "USD": 25,
       "EUR": null,
@@ -401,7 +401,7 @@ window.PRODUCTS = [
     "nombre": "Lámpara con tubo LED de 40",
     "categoria": "Iluminación",
     "descripcion": "110 V",
-    "imagen": "images/producto-31.jpg",
+    "imagen": "images/fondo-blanco/producto-31.jpg",
     "precios": {
       "USD": 6,
       "EUR": null,
@@ -415,7 +415,7 @@ window.PRODUCTS = [
     "nombre": "Ducha TOYO de 3 temperaturas",
     "categoria": "Hogar",
     "descripcion": "110 V · 4400 W",
-    "imagen": "images/producto-32.jpg",
+    "imagen": "images/fondo-blanco/producto-32.jpg",
     "precios": {
       "USD": 21,
       "EUR": null,
@@ -429,7 +429,7 @@ window.PRODUCTS = [
     "nombre": "Arrocera INPUD de 1,5 L",
     "categoria": "Cocina",
     "descripcion": "Marca INPUD · garantía de 1 mes",
-    "imagen": "images/producto-33.jpg",
+    "imagen": "images/fondo-blanco/producto-33.jpg",
     "precios": {
       "USD": 30,
       "EUR": null,
@@ -443,7 +443,7 @@ window.PRODUCTS = [
     "nombre": "Lámpara LED de 12 W",
     "categoria": "Iluminación",
     "descripcion": "110 V · 16 × 16 cm · no recargable",
-    "imagen": "images/producto-34.jpg",
+    "imagen": "images/fondo-blanco/producto-34.jpg",
     "precios": {
       "USD": 6,
       "EUR": null,
@@ -457,7 +457,7 @@ window.PRODUCTS = [
     "nombre": "Presostato",
     "categoria": "Agua",
     "descripcion": "110 V · 60 Hz · presión máxima 15 bar · IP65",
-    "imagen": "images/producto-35.jpg",
+    "imagen": "images/fondo-blanco/producto-35.jpg",
     "precios": {
       "USD": 33,
       "EUR": null,
@@ -471,7 +471,7 @@ window.PRODUCTS = [
     "nombre": "Mochila para fumigar 20 L",
     "categoria": "Herramientas",
     "descripcion": "Capacidad de 20 litros",
-    "imagen": "images/producto-36.jpg",
+    "imagen": "images/fondo-blanco/producto-36.jpg",
     "precios": {
       "USD": 40,
       "EUR": null,
@@ -485,7 +485,7 @@ window.PRODUCTS = [
     "nombre": "Nevera EKO de 3,5 pies",
     "categoria": "Refrigeración",
     "descripcion": "110 V · llave · luz interior · color gris",
-    "imagen": "images/producto-37.jpg",
+    "imagen": "images/fondo-blanco/producto-37.jpg",
     "precios": {
       "USD": 235,
       "EUR": null,
@@ -499,7 +499,7 @@ window.PRODUCTS = [
     "nombre": "Cajita digital FULL HD",
     "categoria": "Electrónica",
     "descripcion": "Decodificadora FULL HD",
-    "imagen": "images/producto-38.jpg",
+    "imagen": "images/fondo-blanco/producto-38.jpg",
     "precios": {
       "USD": 27,
       "EUR": null,
@@ -527,7 +527,7 @@ window.PRODUCTS = [
     "nombre": "Pulidora COOFIX",
     "categoria": "Herramientas",
     "descripcion": "750 W · incluye 5 discos, carbones y accesorios",
-    "imagen": "images/producto-40.jpg",
+    "imagen": "images/fondo-blanco/producto-40.jpg",
     "precios": {
       "USD": 35,
       "EUR": null,
@@ -541,7 +541,7 @@ window.PRODUCTS = [
     "nombre": "Olla a presión de 5 L",
     "categoria": "Cocina",
     "descripcion": "Para gas e infrarrojo",
-    "imagen": "images/producto-41.jpg",
+    "imagen": "images/fondo-blanco/producto-41.jpg",
     "precios": {
       "USD": 32,
       "EUR": null,
@@ -555,7 +555,7 @@ window.PRODUCTS = [
     "nombre": "Taladro",
     "categoria": "Herramientas",
     "descripcion": "Taladro eléctrico · detalles de modelo pendientes",
-    "imagen": "images/producto-43.jpg",
+    "imagen": "images/fondo-blanco/producto-43.jpg",
     "precios": {
       "USD": 33,
       "EUR": null,
@@ -569,7 +569,7 @@ window.PRODUCTS = [
     "nombre": "Maleta de cubos",
     "categoria": "Herramientas",
     "descripcion": "Juego de cubos",
-    "imagen": "images/producto-44.jpg",
+    "imagen": "images/fondo-blanco/producto-44.jpg",
     "precios": {
       "USD": 45,
       "EUR": null,
@@ -583,7 +583,7 @@ window.PRODUCTS = [
     "nombre": "Bomba sumergible de 1 HP",
     "categoria": "Agua",
     "descripcion": "220 V · 15 m de cable · altura máxima 57 m",
-    "imagen": "images/producto-45.jpg",
+    "imagen": "images/fondo-blanco/producto-45.jpg",
     "precios": {
       "USD": 210,
       "EUR": null,
@@ -597,7 +597,7 @@ window.PRODUCTS = [
     "nombre": "Motor periférico SACO de 1 HP",
     "categoria": "Agua",
     "descripcion": "110 V · enrollado e impelente de cobre",
-    "imagen": "images/producto-46.jpg",
+    "imagen": "images/fondo-blanco/producto-46.jpg",
     "precios": {
       "USD": 73,
       "EUR": null,
@@ -611,7 +611,7 @@ window.PRODUCTS = [
     "nombre": "Bomba sumergible SACO de 2 HP",
     "categoria": "Agua",
     "descripcion": "220 V · altura máxima 140 m · incluye botonera",
-    "imagen": "images/producto-47.jpg",
+    "imagen": "images/fondo-blanco/producto-47.jpg",
     "precios": {
       "USD": 240,
       "EUR": null,
@@ -625,7 +625,7 @@ window.PRODUCTS = [
     "nombre": "Motor periférico SACO de ½ HP",
     "categoria": "Agua",
     "descripcion": "110 V · 42 L/min · enrollado de cobre",
-    "imagen": "images/producto-48.jpg",
+    "imagen": "images/fondo-blanco/producto-48.jpg",
     "precios": {
       "USD": 40,
       "EUR": null,
@@ -639,7 +639,7 @@ window.PRODUCTS = [
     "nombre": "Batidora de cristal 1,5 L + molinillo",
     "categoria": "Cocina",
     "descripcion": "Vaso de cristal · colores crema y rojo · 110 V",
-    "imagen": "images/producto-49.jpg",
+    "imagen": "images/fondo-blanco/producto-49.jpg",
     "precios": {
       "USD": 28,
       "EUR": null,
@@ -653,7 +653,7 @@ window.PRODUCTS = [
     "nombre": "Motor autocebante SACO de ½ HP",
     "categoria": "Agua",
     "descripcion": "Ladrón de agua · 110 V · 40 L/min",
-    "imagen": "images/producto-52.jpg",
+    "imagen": "images/fondo-blanco/producto-52.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -667,7 +667,7 @@ window.PRODUCTS = [
     "nombre": "Taladro eléctrico COOFIX con percutor",
     "categoria": "Herramientas",
     "descripcion": "710 W · doble giro · incluye barrena y accesorios",
-    "imagen": "images/producto-43.jpg",
+    "imagen": "images/fondo-blanco/producto-43.jpg",
     "precios": {
       "USD": 35,
       "EUR": null,
@@ -681,7 +681,7 @@ window.PRODUCTS = [
     "nombre": "Motor autocebante GRIMAX de ½ HP",
     "categoria": "Agua",
     "descripcion": "110 V · 35 L/min · succión máxima 8 m",
-    "imagen": "images/producto-55.jpg",
+    "imagen": "images/fondo-blanco/producto-55.jpg",
     "precios": {
       "USD": 52,
       "EUR": null,
@@ -695,7 +695,7 @@ window.PRODUCTS = [
     "nombre": "Microondas EKO de 20 L",
     "categoria": "Cocina",
     "descripcion": "110 V · 700 W · color negro efecto espejo",
-    "imagen": "images/producto-53.jpg",
+    "imagen": "images/fondo-blanco/producto-53.jpg",
     "precios": {
       "USD": 90,
       "EUR": null,
@@ -709,7 +709,7 @@ window.PRODUCTS = [
     "nombre": "Caja fuerte ROYAL de 24 L",
     "categoria": "Hogar",
     "descripcion": "43 × 20 × 35 cm",
-    "imagen": "images/producto-54.jpg",
+    "imagen": "images/fondo-blanco/producto-54.jpg",
     "precios": {
       "USD": 80,
       "EUR": null,
@@ -723,7 +723,7 @@ window.PRODUCTS = [
     "nombre": "Motor periférico COOFIX de 1 HP",
     "categoria": "Agua",
     "descripcion": "750 W · 110 V · enrollado de cobre",
-    "imagen": "images/producto-55.jpg",
+    "imagen": "images/fondo-blanco/producto-55.jpg",
     "precios": {
       "USD": 63,
       "EUR": null,
@@ -737,7 +737,7 @@ window.PRODUCTS = [
     "nombre": "Base giratoria para TV",
     "categoria": "Electrónica",
     "descripcion": "Compatible con televisores de 14 a 55 pulgadas",
-    "imagen": "images/producto-56.jpg",
+    "imagen": "images/fondo-blanco/producto-56.jpg",
     "precios": {
       "USD": 11,
       "EUR": null,
@@ -751,7 +751,7 @@ window.PRODUCTS = [
     "nombre": "Motor SACO centrífugo de 2 HP",
     "categoria": "Agua",
     "descripcion": "220 V · 600 L/min · para piscina y riego",
-    "imagen": "images/producto-57.jpg",
+    "imagen": "images/fondo-blanco/producto-57.jpg",
     "precios": {
       "USD": 245,
       "EUR": null,
@@ -765,7 +765,7 @@ window.PRODUCTS = [
     "nombre": "Arrocera ESTELECTRIC de 1,5 L",
     "categoria": "Cocina",
     "descripcion": "500 W · incluye vaporera · color negro",
-    "imagen": "images/producto-58.jpg",
+    "imagen": "images/fondo-blanco/producto-58.jpg",
     "precios": {
       "USD": 30,
       "EUR": null,
@@ -779,7 +779,7 @@ window.PRODUCTS = [
     "nombre": "Compresor portátil",
     "categoria": "Herramientas",
     "descripcion": "150 PSI",
-    "imagen": "images/producto-59.jpg",
+    "imagen": "images/fondo-blanco/producto-59.jpg",
     "precios": {
       "USD": 40,
       "EUR": null,
@@ -793,7 +793,7 @@ window.PRODUCTS = [
     "nombre": "Olla Reina ESTELECTRIC de 7 L",
     "categoria": "Cocina",
     "descripcion": "1000 W · 110 V · 120 min",
-    "imagen": "images/producto-60.jpg",
+    "imagen": "images/fondo-blanco/producto-60.jpg",
     "precios": {
       "USD": 55,
       "EUR": null,
@@ -807,7 +807,7 @@ window.PRODUCTS = [
     "nombre": "Batidor de mano con tazón",
     "categoria": "Cocina",
     "descripcion": "5 velocidades · tazón de acero inoxidable · 110 V",
-    "imagen": "images/producto-61.jpg",
+    "imagen": "images/fondo-blanco/producto-61.jpg",
     "precios": {
       "USD": 45,
       "EUR": null,
@@ -815,6 +815,20 @@ window.PRODUCTS = [
     },
     "etiqueta": "Cocina",
     "costoProveedor": 40
+  },
+  {
+    "id": "sg-057",
+    "nombre": "Picador eléctrico Ninja Express Chop 200 W",
+    "categoria": "Cocina",
+    "descripcion": "Picador de alimentos · modelo NJ1002UKBK · incluye recipiente y accesorios",
+    "imagen": "images/fondo-blanco/ninja-express-chop.jpg",
+    "precios": {
+      "USD": null,
+      "EUR": null,
+      "CUP": null
+    },
+    "etiqueta": "Cocina",
+    "costoProveedor": null
   }
 ];
 window.COMBOS = [

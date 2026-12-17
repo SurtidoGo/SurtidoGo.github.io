@@ -73,7 +73,9 @@
   document.querySelectorAll(".side-menu a").forEach(a=>a.addEventListener("click",closeMenu));
   $("#accountEntry").addEventListener("click",()=>toast("Las cuentas de clientes se activarán al conectar un servicio seguro de registro e inicio de sesión."));
   const contactMsg="Hola, quisiera información sobre los productos y servicios de SurtidoGo.";
-  ["#footerWhatsApp","#promoWhatsApp","#menuSupport","#mobileWhatsApp"].forEach(sel=>{const el=$(sel);if(el)el.href=wa(contactMsg);});
+  ["#footerWhatsApp","#menuSupport","#mobileWhatsApp"].forEach(sel=>{const el=$(sel);if(el)el.href=wa(contactMsg);});
+  const remittanceLink=$("#promoWhatsApp");
+  if(remittanceLink)remittanceLink.href=wa("Hola, quisiera información sobre el servicio de remesas a Cuba. ¿Puedo enviar desde mi país y cómo se realiza la entrega en Cuba?");
   $("#year").textContent=new Date().getFullYear();
 
   // Carrusel publicitario editable desde products.js. Cambia cada 4,5 segundos.
