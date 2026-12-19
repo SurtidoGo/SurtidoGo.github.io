@@ -673,7 +673,7 @@ window.COMBOS = [
     "nombre": "Motor de agua COOFIX + presostato WAX",
     "categoria": "Combo",
     "descripcion": "Motor COOFIX + presostato WAX",
-    "imagen": "images/foto-pendiente.svg",
+    imagen: "images/combo-007-motor-coofix-presostato-wax.jpg",
     "precios": {"USD": 70, "EUR": null, "CUP": null},
     "etiqueta": "Combo",
     "costoProveedor": 55
