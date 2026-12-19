@@ -77,12 +77,12 @@ window.PRODUCTS = [
   },
   {
     "id": "sg-005",
-    "nombre": "Producto pendiente de identificar",
-    "categoria": "Otros",
-    "descripcion": "Nombre y características pendientes de confirmar",
-    "imagen": "images/IMG-20261216-WA0003.jpg",
+    "nombre": "Caja fuerte ROYAL de 24 L",
+    "categoria": "Hogar",
+    "descripcion": "43 × 20 × 35 cm",
+    "imagen": "images/producto-54.jpg",
     "precios": {"USD": 60, "EUR": null, "CUP": null},
-    "etiqueta": "Otros",
+    "etiqueta": "Hogar",
     "costoProveedor": 55
   },
   {
