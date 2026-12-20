@@ -149,7 +149,8 @@ function errorMessage(error) {
   };
 
   return messages[error.code] || `Error Firebase: ${error.code || "sin código"} - ${error.message}`;
-  
+}
+
 // ==========================================
 // VENTANA DE AUTENTICACIÓN
 // ==========================================
