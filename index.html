@@ -1,373 +1,259 @@
 
-(() => {
-  const $ = (s) => document.querySelector(s);
-  const config = window.STORE_CONFIG || {
-    storeName: "SurtidoGo",
-    whatsapp: "5358890666"
-  };
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#061d2d">
+  <meta name="description" content="SurtidoGo: electrodomésticos, combos, aceites para motor y ofertas. Consulta y solicita tu pedido por WhatsApp en USD, EUR o CUP.">
+  <meta property="og:title" content="SurtidoGo | Todo lo que buscas">
+  <meta property="og:description" content="Explora el catálogo de SurtidoGo y envía tu pedido por WhatsApp.">
+  <title>SurtidoGo | Todo lo que buscas</title>
 
-  const products = [
-    ...(window.PRODUCTS || []),
-    ...(window.COMBOS || []),
-    ...(window.MOTOR_OILS || [])
-  ];
+  <link rel="stylesheet" href="styles.css?v=20261217a">
+  <script src="products.js?v=20261217a" defer></script>
+  <script src="script.js?v=20261217b" defer></script>
+  <script type="module" src="auth.js?v=20261219b"></script>
+</head>
+<body>
 
-  let currency = "USD";
+  <div class="top-strip">SurtidoGo · Productos para tu hogar y mucho más</div>
 
-  let cart = (() => {
-    try {
-      return JSON.parse(localStorage.getItem("surtidogo_cart") || "[]");
-    } catch (_) {
-      return [];
-    }
-  })();
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="SurtidoGo, inicio">
+      <span class="brand-mark">S</span>
+      <span class="brand-name">SURTIDOGO<small>TODO LO QUE BUSCAS</small></span>
+    </a>
 
-  const saveCart = () => {
-    try {
-      localStorage.setItem("surtidogo_cart", JSON.stringify(cart));
-    } catch (_) {}
-  };
+    <div class="header-tools">
+      <button class="header-cart" id="openCart" aria-label="Abrir carrito">
+        <span class="cart-icon">🛒</span><b id="cartCount">0</b>
+      </button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
 
-  const money = (v, c) =>
-    v == null || v === ""
-      ? "Consultar precio"
-      : new Intl.NumberFormat("es", {
-          style: "currency",
-          currency: c,
-          maximumFractionDigits: 2
-        }).format(Number(v));
+    <form class="search-bar" id="homeSearchForm" action="catalogo.html" method="get">
+      <span>⌕</span>
+      <input id="searchInput" name="q" type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+      <button type="submit" aria-label="Buscar">Buscar</button>
+    </form>
+  </header>
 
-  const esc = v =>
-    String(v ?? "").replace(/[&<>"']/g, c => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    }[c]));
+  <nav class="category-nav" aria-label="Secciones principales">
+    <a href="#electrodomesticos">Electrodomésticos</a>
+    <a href="#combos">Combos</a>
+    <a href="#aceites">Aceites para motor</a>
+    <a href="#ofertas">Ofertas</a>
+  </nav>
 
-  const wa = msg =>
-    `https://wa.me/${config.whatsapp}?text=${encodeURIComponent(msg)}`;
+  <div class="announcement" id="announcement">
+    Consulta disponibilidad y precios por WhatsApp · USD · EUR · CUP
+  </div>
 
-  function toast(msg) {
-    const el = $("#toast");
-    if (!el) return;
+  <main id="inicio">
 
-    el.textContent = msg;
-    el.classList.add("show");
+    <section class="hero" aria-label="Promociones destacadas">
+      <div class="hero-copy">
+        <span class="hero-kicker" id="heroKicker">BIENVENIDO A SURTIDOGO</span>
+        <h1 id="heroTitle">Todo para tu hogar,<br>en un solo lugar.</h1>
+        <p id="heroText">Electrodomésticos, combos, aceites para motor y promociones especiales.</p>
+        <a class="hero-button" id="heroLink" href="#electrodomesticos">
+          Explorar productos <span>›</span>
+        </a>
+      </div>
+    </section>
 
-    setTimeout(() => el.classList.remove("show"), 1900);
-  }
+    <section class="benefits" aria-label="Ventajas">
+      <div>
+        <span class="benefit-icon">▣</span>
+        <strong>Catálogo variado</strong>
+        <small>Productos y promociones</small>
+      </div>
+      <div>
+        <span class="benefit-icon">✓</span>
+        <strong>Pedido sencillo</strong>
+        <small>Desde tu carrito</small>
+      </div>
+      <div>
+        <span class="benefit-icon">◌</span>
+        <strong>Atención por WhatsApp</strong>
+        <small>Consulta personalizada</small>
+      </div>
+    </section>
 
-  function renderCards(list, target, { showEmpty = true } = {}) {
-    const host = $(target);
-    if (!host) return;
+    <section class="catalog-section" id="electrodomesticos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">SURTIDOGO</span>
+          <h2>Electrodomésticos</h2>
+          <p>Una selección de productos destacados. En Ver catálogo encontrarás todo el inventario.</p>
+        </div>
+        <a href="catalogo.html" class="see-all">Ver catálogo ›</a>
+      </div>
 
-    host.innerHTML = list.length
-      ? list.map(p => `
-        <article class="product-card">
-          <div class="product-image">
-            <img
-              src="${esc(p.imagen)}"
-              alt="${esc(p.nombre)}"
-              loading="lazy"
-              referrerpolicy="no-referrer"
-              onerror="this.onerror=null;this.src='images/foto-pendiente.svg'"
-            >
-          </div>
+      <div class="catalog-controls">
+        <label class="currency-control">Moneda
+          <select id="currencySelect">
+            <option value="USD">USD · Dólares</option>
+            <option value="EUR">EUR · Euros</option>
+            <option value="CUP">CUP · Pesos cubanos</option>
+          </select>
+        </label>
+        <span class="catalog-note">Precios publicados en USD · disponibilidad a confirmar</span>
+      </div>
 
-          <div class="product-info">
-            <span class="product-category">${esc(p.categoria)}</span>
-            <h3>${esc(p.nombre)}</h3>
-            <p class="product-description">${esc(p.descripcion || "")}</p>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
 
-            <div class="product-price">
-              ${money(p.precios?.[currency], currency)}
-              <small>${p.precios?.[currency] == null ? "" : currency}</small>
-            </div>
+    <section class="catalog-section tinted" id="combos">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">AHORRA COMPRANDO EN CONJUNTO</span>
+          <h2>Combos de electrodomésticos</h2>
+          <p>Combinaciones prácticas para equipar tu hogar.</p>
+        </div>
+      </div>
+      <div class="product-grid" id="comboGrid"></div>
+    </section>
 
-            <button class="add-button" data-add="${esc(p.id)}">
-              Agregar al carrito
-            </button>
+    <section class="catalog-section" id="aceites">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CUIDADO DE TU VEHÍCULO</span>
+          <h2>Aceites para motor</h2>
+          <p>Próximamente publicaremos marcas, viscosidades y presentaciones.</p>
+        </div>
+      </div>
+      <div class="product-grid" id="oilGrid"></div>
+    </section>
+
+    <section class="promo-section" id="ofertas">
+      <div class="promo-copy">
+        <span class="eyebrow">SERVICIO NUEVO</span>
+        <h2>Remesas a Cuba</h2>
+        <p>Envía dinero desde cualquier país. Entregamos el dinero en Cuba. Escríbenos para consultar disponibilidad y condiciones.</p>
+        <a id="promoWhatsApp" href="#" class="outline-button">Consultar por WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="how-section" id="como-pedir">
+      <h2>Pedir es así de fácil</h2>
+      <div class="steps">
+        <article>
+          <b>1</b>
+          <div>
+            <strong>Elige</strong>
+            <p>Explora las secciones y añade productos al carrito.</p>
           </div>
         </article>
-      `).join("")
-      : (
-          showEmpty
-            ? `<div class="empty-results">No encontramos coincidencias.</div>`
-            : ""
-        );
-  }
+        <article>
+          <b>2</b>
+          <div>
+            <strong>Revisa</strong>
+            <p>Comprueba las cantidades y selecciona USD, EUR o CUP.</p>
+          </div>
+        </article>
+        <article>
+          <b>3</b>
+          <div>
+            <strong>Envía tu pedido</strong>
+            <p>WhatsApp abrirá un mensaje con tu selección para confirmar disponibilidad, precio y entrega.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  function renderAll() {
-    const all = window.PRODUCTS || [];
+  </main>
 
-    // Cuatro productos destacados en la página principal.
-    renderCards(all.slice(0, 4), "#productGrid", {
-      showEmpty: false
-    });
+  <footer id="contacto">
+    <div class="footer-brand">
+      <span class="brand-mark">S</span>
+      <span class="brand-name">SURTIDOGO<small>TODO LO QUE BUSCAS</small></span>
+    </div>
+    <p>Estamos para ayudarte a encontrar lo que necesitas.</p>
+    <a id="footerWhatsApp" href="#">Atención al cliente por WhatsApp ↗</a>
+    <small>Los precios, modelos, disponibilidad, garantías y condiciones de entrega deben confirmarse antes de completar la compra. Esta página no procesa pagos.</small>
+    <div class="copyright">© <span id="year"></span> SurtidoGo · Todos los derechos reservados</div>
+  </footer>
 
-    // Sección de combos.
-    renderCards(window.COMBOS || [], "#comboGrid", {
-      showEmpty: false
-    });
+  <div class="menu-backdrop" id="menuBackdrop"></div>
 
-    // Sección de aceites para motor.
-    renderCards(window.MOTOR_OILS || [], "#oilGrid", {
-      showEmpty: false
-    });
-  }
+  <aside class="side-menu" id="sideMenu" aria-hidden="true">
+    <div class="side-menu-head">
+      <div>
+        <span class="eyebrow">BIENVENIDO</span>
+        <h2>Mi espacio</h2>
+      </div>
+      <button id="closeMenu" class="close-button" aria-label="Cerrar menú">×</button>
+    </div>
 
-  function renderCart() {
-    saveCart();
+    <button class="account-entry" id="accountEntry">
+      <span class="menu-symbol">👤</span>
+      <span>
+        <strong>Iniciar sesión / Crear cuenta</strong>
+        <small>Acceso de clientes</small>
+      </span>
+      <b>›</b>
+    </button>
 
-    const count = cart.reduce((n, x) => n + x.qty, 0);
+    <div class="menu-label">EXPLORAR</div>
+    <a href="#ofertas" class="menu-link">🏷️ <span>Ofertas y promociones</span><b>›</b></a>
+    <a href="#electrodomesticos" class="menu-link">▣ <span>Electrodomésticos</span><b>›</b></a>
+    <a href="#combos" class="menu-link">▦ <span>Combos</span><b>›</b></a>
+    <a href="#aceites" class="menu-link">◉ <span>Aceites para motor</span><b>›</b></a>
 
-    if ($("#cartCount")) $("#cartCount").textContent = count;
-    if ($("#mobileCartCount")) $("#mobileCartCount").textContent = count;
+    <div class="menu-label">TU CUENTA</div>
+    <button class="menu-link menu-action" data-info="La sección Mi cuenta estará disponible cuando conectemos el servicio de cuentas.">
+      👤 <span>Mi cuenta</span><b>›</b>
+    </button>
+    <button class="menu-link menu-action" data-info="El historial de pedidos requiere activar un servicio de cuentas y almacenamiento.">
+      ▤ <span>Mis pedidos</span><b>›</b>
+    </button>
 
-    const cartItems = $("#cartItems");
+    <div class="menu-label">AYUDA</div>
+    <a id="menuSupport" class="menu-link" href="#">☏ <span>Atención al cliente</span><b>›</b></a>
+    <a href="#como-pedir" class="menu-link">ⓘ <span>Cómo comprar</span><b>›</b></a>
 
-    if (cartItems) {
-      cartItems.innerHTML = cart.length
-        ? cart.map(item => {
-            const p = products.find(x => x.id === item.id);
-            if (!p) return "";
+    <div class="menu-foot">SurtidoGo · Atención directa</div>
+  </aside>
 
-            return `
-              <div class="cart-item">
-                <img src="${esc(p.imagen)}" alt="">
-                <div>
-                  <strong>${esc(p.nombre)}</strong>
-                  <small>${money(p.precios?.[currency], currency)} · ${currency}</small>
-                  <div class="quantity">
-                    <button data-minus="${esc(p.id)}">−</button>
-                    <span>${item.qty}</span>
-                    <button data-plus="${esc(p.id)}">+</button>
-                  </div>
-                </div>
-                <button class="remove-item" data-remove="${esc(p.id)}" aria-label="Eliminar">×</button>
-              </div>
-            `;
-          }).join("")
-        : `<div class="empty-cart">Tu carrito está vacío.</div>`;
-    }
+  <div class="cart-backdrop" id="cartBackdrop"></div>
 
-    const priced = cart.length &&
-      cart.every(i => products.find(p => p.id === i.id)?.precios?.[currency] != null);
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Mi carrito" aria-hidden="true">
+    <div class="cart-head">
+      <div>
+        <span class="eyebrow">TU SELECCIÓN</span>
+        <h2>Mi carrito</h2>
+      </div>
+      <button id="closeCart" class="close-button" aria-label="Cerrar">×</button>
+    </div>
 
-    const total = cart.reduce((sum, i) => {
-      const p = products.find(x => x.id === i.id);
-      return sum + (Number(p?.precios?.[currency]) || 0) * i.qty;
-    }, 0);
+    <div class="cart-items" id="cartItems">
+      <div class="empty-cart">Tu carrito está vacío.</div>
+    </div>
 
-    if ($("#cartTotal")) {
-      $("#cartTotal").textContent = priced
-        ? `Total estimado: ${money(total, currency)}`
-        : "Total pendiente de confirmar por WhatsApp";
-    }
+    <div class="cart-bottom">
+      <label>Moneda del pedido
+        <select id="cartCurrency">
+          <option value="USD">USD · Dólares</option>
+          <option value="EUR">EUR · Euros</option>
+          <option value="CUP">CUP · Pesos cubanos</option>
+        </select>
+      </label>
+      <p id="cartTotal">Total pendiente de confirmar</p>
+      <button class="send-order" id="sendOrder">Enviar pedido por WhatsApp ↗</button>
+      <small>El pedido se enviará como consulta. No se realiza ningún cobro en esta página.</small>
+    </div>
+  </aside>
 
-    if ($("#cartCurrency")) {
-      $("#cartCurrency").value = currency;
-    }
-  }
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  function add(id) {
-    const p = products.find(x => x.id === id);
-    if (!p) return;
+  <div class="mobile-bottom">
+    <button id="mobileOpenCart">▣ &nbsp; Hacer pedido <b id="mobileCartCount">0</b></button>
+    <a id="mobileWhatsApp" href="#">◌ &nbsp; WhatsApp</a>
+  </div>
 
-    const item = cart.find(x => x.id === id);
-
-    if (item) {
-      item.qty++;
-    } else {
-      cart.push({ id, qty: 1 });
-    }
-
-    renderCart();
-    toast(`${p.nombre} añadido al carrito`);
-  }
-
-  function openCart() {
-    $("#cartDrawer")?.classList.add("open");
-    $("#cartBackdrop")?.classList.add("show");
-    $("#cartDrawer")?.setAttribute("aria-hidden", "false");
-  }
-
-  function closeCart() {
-    $("#cartDrawer")?.classList.remove("open");
-    $("#cartBackdrop")?.classList.remove("show");
-    $("#cartDrawer")?.setAttribute("aria-hidden", "true");
-  }
-
-  function openMenu() {
-    $("#sideMenu")?.classList.add("open");
-    $("#menuBackdrop")?.classList.add("show");
-    $("#sideMenu")?.setAttribute("aria-hidden", "false");
-    $("#menuToggle")?.setAttribute("aria-expanded", "true");
-  }
-
-  function closeMenu() {
-    $("#sideMenu")?.classList.remove("open");
-    $("#menuBackdrop")?.classList.remove("show");
-    $("#sideMenu")?.setAttribute("aria-hidden", "true");
-    $("#menuToggle")?.setAttribute("aria-expanded", "false");
-  }
-
-  function sendOrder() {
-    if (!cart.length) {
-      toast("Añade al menos un producto.");
-      return;
-    }
-
-    const lines = cart.map(i => {
-      const p = products.find(x => x.id === i.id);
-      if (!p) return "";
-
-      return `• ${p.nombre} x${i.qty} — ${money(p.precios?.[currency], currency)}`;
-    }).filter(Boolean);
-
-    const priced = cart.every(i =>
-      products.find(p => p.id === i.id)?.precios?.[currency] != null
-    );
-
-    const total = cart.reduce((sum, i) => {
-      const p = products.find(x => x.id === i.id);
-      return sum + (Number(p?.precios?.[currency]) || 0) * i.qty;
-    }, 0);
-
-    const totalLine = priced
-      ? `Total estimado del pedido: ${money(total, currency)}`
-      : "Total del pedido: pendiente de confirmar";
-
-    const msg = `Hola, SurtidoGo. Quisiera realizar esta solicitud de pedido:
-
-${lines.join("\n")}
-
-${totalLine}
-Moneda preferida: ${currency}
-
-Por favor, confirmen disponibilidad, precio final y condiciones de entrega.`;
-
-    window.open(wa(msg), "_blank", "noopener,noreferrer");
-  }
-
-  document.addEventListener("click", e => {
-    const addBtn = e.target.closest("[data-add]");
-    if (addBtn) add(addBtn.dataset.add);
-
-    const plus = e.target.closest("[data-plus]");
-    const minus = e.target.closest("[data-minus]");
-    const remove = e.target.closest("[data-remove]");
-
-    const control = plus || minus || remove;
-
-    if (control) {
-      const id =
-        control.dataset.plus ||
-        control.dataset.minus ||
-        control.dataset.remove;
-
-      const item = cart.find(x => x.id === id);
-
-      if (remove) {
-        cart = cart.filter(x => x.id !== id);
-      } else if (item && plus) {
-        item.qty++;
-      } else if (item && minus) {
-        item.qty--;
-
-        if (item.qty <= 0) {
-          cart = cart.filter(x => x.id !== id);
-        }
-      }
-
-      renderCart();
-    }
-
-    const info = e.target.closest("[data-info]");
-    if (info) toast(info.dataset.info);
-  });
-
-  const homeSearchForm = $("#homeSearchForm");
-
-  if (homeSearchForm) {
-    homeSearchForm.addEventListener("submit", e => {
-      e.preventDefault();
-
-      const term = $("#searchInput")?.value.trim() || "";
-
-      if (term) {
-        window.location.href = `catalogo.html?q=${encodeURIComponent(term)}`;
-      } else {
-        window.location.href = "catalogo.html";
-      }
-    });
-  }
-
-  $("#currencySelect")?.addEventListener("change", e => {
-    currency = e.target.value;
-
-    if ($("#cartCurrency")) {
-      $("#cartCurrency").value = currency;
-    }
-
-    renderAll();
-    renderCart();
-  });
-
-  $("#cartCurrency")?.addEventListener("change", e => {
-    currency = e.target.value;
-
-    if ($("#currencySelect")) {
-      $("#currencySelect").value = currency;
-    }
-
-    renderAll();
-    renderCart();
-  });
-
-  $("#openCart")?.addEventListener("click", openCart);
-  $("#mobileOpenCart")?.addEventListener("click", openCart);
-
-  $("#closeCart")?.addEventListener("click", closeCart);
-  $("#cartBackdrop")?.addEventListener("click", closeCart);
-  $("#sendOrder")?.addEventListener("click", sendOrder);
-
-  $("#menuToggle")?.addEventListener("click", openMenu);
-  $("#closeMenu")?.addEventListener("click", closeMenu);
-  $("#menuBackdrop")?.addEventListener("click", closeMenu);
-
-  document.querySelectorAll(".side-menu a").forEach(a => {
-    a.addEventListener("click", closeMenu);
-  });
-
-  const contactMsg =
-    "Hola, quisiera información sobre los productos y servicios de SurtidoGo.";
-
-  ["#footerWhatsApp", "#menuSupport", "#mobileWhatsApp"].forEach(sel => {
-    const el = $(sel);
-    if (el) el.href = wa(contactMsg);
-  });
-
-  const remittanceLink = $("#promoWhatsApp");
-
-  if (remittanceLink) {
-    remittanceLink.href = wa(
-      "Hola, quisiera información sobre el servicio de remesas a Cuba. ¿Puedo enviar desde mi país y cómo se realiza la entrega en Cuba?"
-    );
-  }
-
-  if ($("#year")) {
-    $("#year").textContent = new Date().getFullYear();
-  }
-
-  // Cargar productos, combos, aceites y carrito.
-  // El carrusel publicitario fue eliminado.
-  renderAll();
-  renderCart();
-
-  if (window.location.hash === "#carrito") {
-    openCart();
-  }
-})();
+</body>
+</html>
