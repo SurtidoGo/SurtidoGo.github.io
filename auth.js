@@ -148,9 +148,8 @@ function errorMessage(error) {
     "auth/network-request-failed": "Error de conexión. Comprueba Internet."
   };
 
-  return messages[error.code] || "Ocurrió un error. Inténtalo nuevamente.";
-}
-
+  return messages[error.code] || `Error Firebase: ${error.code || "sin código"} - ${error.message}`;
+  
 // ==========================================
 // VENTANA DE AUTENTICACIÓN
 // ==========================================
