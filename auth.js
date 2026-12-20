@@ -16,7 +16,7 @@ import {
 // ==========================================
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAcgsF6GqfaO1DZhVrparEykPZNgAV5eCI",
+  apiKey: "AIzaSyAcgsF6GqfaO1DZvHrparEykPZNgAV5eCI",
   authDomain: "surtidogo.firebaseapp.com",
   projectId: "surtidogo",
   storageBucket: "surtidogo.firebasestorage.app",
