@@ -71,7 +71,6 @@
   $("#closeCart").addEventListener("click",closeCart);$("#cartBackdrop").addEventListener("click",closeCart);$("#sendOrder").addEventListener("click",sendOrder);
   $("#menuToggle").addEventListener("click",openMenu);$("#closeMenu").addEventListener("click",closeMenu);$("#menuBackdrop").addEventListener("click",closeMenu);
   document.querySelectorAll(".side-menu a").forEach(a=>a.addEventListener("click",closeMenu));
-  $("#accountEntry").addEventListener("click",()=>toast("Las cuentas de clientes se activarán al conectar un servicio seguro de registro e inicio de sesión."));
   const contactMsg="Hola, quisiera información sobre los productos y servicios de SurtidoGo.";
   ["#footerWhatsApp","#menuSupport","#mobileWhatsApp"].forEach(sel=>{const el=$(sel);if(el)el.href=wa(contactMsg);});
   const remittanceLink=$("#promoWhatsApp");
